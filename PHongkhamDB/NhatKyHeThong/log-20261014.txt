@@ -1,0 +1,196 @@
+2026-10-14 11:13:58 [INF] User profile is available. Using 'C:\Users\DO NAM THANH\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-10-14 11:13:59 [INF] Creating key {e34d3e63-3bee-4442-bdef-6cf3e0cb4fea} with creation date 2026-10-14 04:13:59Z, activation date 2026-10-14 04:13:59Z, and expiration date 2027-01-12 04:13:59Z.
+2026-10-14 11:13:59 [INF] Writing data to file 'C:\Users\DO NAM THANH\AppData\Local\ASP.NET\DataProtection-Keys\key-e34d3e63-3bee-4442-bdef-6cf3e0cb4fea.xml'.
+2026-10-14 11:13:59 [INF] Request starting HTTP/2 GET https://localhost:44392/swagger - null null
+2026-10-14 11:13:59 [INF] Application started. Press Ctrl+C to shut down.
+2026-10-14 11:13:59 [INF] Hosting environment: Development
+2026-10-14 11:13:59 [INF] Content root path: G:\0_Năm3\hướng dịch vụ\PHongkhamDB
+2026-10-14 11:14:00 [INF] Request starting HTTP/2 GET https://localhost:44392/swagger/index.html - null null
+2026-10-14 11:14:00 [INF] Request finished HTTP/2 GET https://localhost:44392/swagger - 301 null null 845.1963ms
+2026-10-14 11:14:00 [INF] Request finished HTTP/2 GET https://localhost:44392/swagger/index.html - 200 null text/html;charset=utf-8 114.8586ms
+2026-10-14 11:14:00 [INF] Request starting HTTP/2 GET https://localhost:44392/swagger/swagger-ui.css - null null
+2026-10-14 11:14:00 [INF] Request starting HTTP/2 GET https://localhost:44392/swagger/swagger-ui-bundle.js - null null
+2026-10-14 11:14:00 [INF] Request starting HTTP/2 GET https://localhost:44392/swagger/swagger-ui-standalone-preset.js - null null
+2026-10-14 11:14:00 [INF] Request starting HTTP/2 GET https://localhost:44392/_framework/aspnetcore-browser-refresh.js - null null
+2026-10-14 11:14:00 [INF] Request starting HTTP/2 GET https://localhost:44392/_vs/browserLink - null null
+2026-10-14 11:14:00 [INF] Request finished HTTP/2 GET https://localhost:44392/_framework/aspnetcore-browser-refresh.js - 200 16507 application/javascript; charset=utf-8 6.0595ms
+2026-10-14 11:14:00 [INF] Sending file. Request path: '/swagger-ui-standalone-preset.js'. Physical path: 'N/A'
+2026-10-14 11:14:00 [INF] Sending file. Request path: '/swagger-ui.css'. Physical path: 'N/A'
+2026-10-14 11:14:00 [INF] Request finished HTTP/2 GET https://localhost:44392/swagger/swagger-ui.css - 200 152034 text/css 22.6677ms
+2026-10-14 11:14:00 [INF] Request finished HTTP/2 GET https://localhost:44392/swagger/swagger-ui-standalone-preset.js - 200 230280 text/javascript 21.8856ms
+2026-10-14 11:14:00 [INF] Sending file. Request path: '/swagger-ui-bundle.js'. Physical path: 'N/A'
+2026-10-14 11:14:00 [INF] Request finished HTTP/2 GET https://localhost:44392/swagger/swagger-ui-bundle.js - 200 1456926 text/javascript 67.0483ms
+2026-10-14 11:14:00 [INF] Request finished HTTP/2 GET https://localhost:44392/_vs/browserLink - 200 null text/javascript; charset=UTF-8 343.3846ms
+2026-10-14 11:14:00 [INF] Request starting HTTP/2 GET https://localhost:44392/swagger/v1/swagger.json - null null
+2026-10-14 11:14:00 [INF] Request starting HTTP/2 GET https://localhost:44392/swagger/favicon-32x32.png - null null
+2026-10-14 11:14:00 [INF] Sending file. Request path: '/favicon-32x32.png'. Physical path: 'N/A'
+2026-10-14 11:14:00 [INF] Request finished HTTP/2 GET https://localhost:44392/swagger/favicon-32x32.png - 200 628 image/png 1.77ms
+2026-10-14 11:14:00 [INF] Request finished HTTP/2 GET https://localhost:44392/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 21.9072ms
+2026-10-14 11:43:23 [INF] User profile is available. Using 'C:\Users\DO NAM THANH\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-10-14 11:43:24 [INF] Request starting HTTP/2 GET https://localhost:44392/swagger/index.html - null null
+2026-10-14 11:43:24 [INF] Application started. Press Ctrl+C to shut down.
+2026-10-14 11:43:24 [INF] Hosting environment: Development
+2026-10-14 11:43:24 [INF] Content root path: G:\0_Năm3\hướng dịch vụ\PHongkhamDB
+2026-10-14 11:43:24 [INF] Request starting HTTP/2 GET https://localhost:44392/_framework/aspnetcore-browser-refresh.js - null null
+2026-10-14 11:43:24 [INF] Request starting HTTP/2 GET https://localhost:44392/_vs/browserLink - null null
+2026-10-14 11:43:24 [INF] Request finished HTTP/2 GET https://localhost:44392/swagger/index.html - 200 null text/html;charset=utf-8 343.2592ms
+2026-10-14 11:43:24 [INF] Request finished HTTP/2 GET https://localhost:44392/_framework/aspnetcore-browser-refresh.js - 200 16507 application/javascript; charset=utf-8 12.0714ms
+2026-10-14 11:43:24 [INF] Request finished HTTP/2 GET https://localhost:44392/_vs/browserLink - 200 null text/javascript; charset=UTF-8 52.9078ms
+2026-10-14 11:43:24 [INF] Request starting HTTP/2 GET https://localhost:44392/swagger/v1/swagger.json - null null
+2026-10-14 11:43:24 [INF] Request finished HTTP/2 GET https://localhost:44392/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 21.7063ms
+2026-10-14 11:55:54 [INF] User profile is available. Using 'C:\Users\DO NAM THANH\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-10-14 11:55:54 [INF] Request starting HTTP/2 GET https://localhost:44392/swagger/index.html - null null
+2026-10-14 11:55:54 [INF] Application started. Press Ctrl+C to shut down.
+2026-10-14 11:55:54 [INF] Hosting environment: Development
+2026-10-14 11:55:54 [INF] Content root path: G:\0_Năm3\hướng dịch vụ\PHongkhamDB
+2026-10-14 11:55:54 [INF] Request finished HTTP/2 GET https://localhost:44392/swagger/index.html - 200 null text/html;charset=utf-8 116.1543ms
+2026-10-14 11:55:54 [INF] Request starting HTTP/2 GET https://localhost:44392/_framework/aspnetcore-browser-refresh.js - null null
+2026-10-14 11:55:54 [INF] Request starting HTTP/2 GET https://localhost:44392/_vs/browserLink - null null
+2026-10-14 11:55:54 [INF] Request finished HTTP/2 GET https://localhost:44392/_framework/aspnetcore-browser-refresh.js - 200 16507 application/javascript; charset=utf-8 6.2131ms
+2026-10-14 11:55:54 [INF] Request finished HTTP/2 GET https://localhost:44392/_vs/browserLink - 200 null text/javascript; charset=UTF-8 24.8586ms
+2026-10-14 11:55:54 [INF] Request starting HTTP/2 GET https://localhost:44392/swagger/v1/swagger.json - null null
+2026-10-14 11:55:54 [INF] Request finished HTTP/2 GET https://localhost:44392/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 10.203ms
+2026-10-14 12:05:12 [INF] User profile is available. Using 'C:\Users\DO NAM THANH\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-10-14 12:05:12 [INF] Request starting HTTP/2 GET https://localhost:44392/swagger/index.html - null null
+2026-10-14 12:05:12 [INF] Application started. Press Ctrl+C to shut down.
+2026-10-14 12:05:12 [INF] Hosting environment: Development
+2026-10-14 12:05:12 [INF] Content root path: G:\0_Năm3\hướng dịch vụ\PHongkhamDB
+2026-10-14 12:05:12 [INF] Request finished HTTP/2 GET https://localhost:44392/swagger/index.html - 200 null text/html;charset=utf-8 125.6008ms
+2026-10-14 12:05:12 [INF] Request starting HTTP/2 GET https://localhost:44392/_framework/aspnetcore-browser-refresh.js - null null
+2026-10-14 12:05:12 [INF] Request starting HTTP/2 GET https://localhost:44392/_vs/browserLink - null null
+2026-10-14 12:05:12 [INF] Request finished HTTP/2 GET https://localhost:44392/_framework/aspnetcore-browser-refresh.js - 200 16507 application/javascript; charset=utf-8 4.221ms
+2026-10-14 12:05:12 [INF] Request finished HTTP/2 GET https://localhost:44392/_vs/browserLink - 200 null text/javascript; charset=UTF-8 30.3807ms
+2026-10-14 12:05:12 [INF] Request starting HTTP/2 GET https://localhost:44392/swagger/v1/swagger.json - null null
+2026-10-14 12:05:12 [INF] Request finished HTTP/2 GET https://localhost:44392/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 18.2839ms
+2026-10-14 12:07:18 [INF] Request starting HTTP/2 GET https://localhost:44392/swagger/index.html - null null
+2026-10-14 12:07:18 [INF] Request finished HTTP/2 GET https://localhost:44392/swagger/index.html - 200 null text/html;charset=utf-8 16.3267ms
+2026-10-14 12:07:18 [INF] Request starting HTTP/2 GET https://localhost:44392/_framework/aspnetcore-browser-refresh.js - null null
+2026-10-14 12:07:18 [INF] Request finished HTTP/2 GET https://localhost:44392/_framework/aspnetcore-browser-refresh.js - 200 16507 application/javascript; charset=utf-8 1.7898ms
+2026-10-14 12:07:18 [INF] Request starting HTTP/2 GET https://localhost:44392/_vs/browserLink - null null
+2026-10-14 12:07:18 [INF] Request finished HTTP/2 GET https://localhost:44392/_vs/browserLink - 200 null text/javascript; charset=UTF-8 19.7932ms
+2026-10-14 12:07:19 [INF] Request starting HTTP/2 GET https://localhost:44392/swagger/v1/swagger.json - null null
+2026-10-14 12:07:19 [INF] Request finished HTTP/2 GET https://localhost:44392/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 19.0763ms
+2026-10-14 12:08:04 [INF] Request starting HTTP/2 GET https://localhost:44392/api/NguoiDung/danh-sach-bac-si - null null
+2026-10-14 12:08:06 [INF] Executing endpoint 'API.Controllers.NguoiDungController.LayDanhSachBacSi (PHongkhamDB)'
+2026-10-14 12:08:06 [INF] Route matched with {action = "LayDanhSachBacSi", controller = "NguoiDung"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult LayDanhSachBacSi() on controller API.Controllers.NguoiDungController (PHongkhamDB).
+2026-10-14 12:08:17 [INF] Executed action API.Controllers.NguoiDungController.LayDanhSachBacSi (PHongkhamDB) in 10564.6786ms
+2026-10-14 12:08:17 [INF] Executed endpoint 'API.Controllers.NguoiDungController.LayDanhSachBacSi (PHongkhamDB)'
+2026-10-14 12:08:17 [ERR] An unhandled exception has occurred while executing the request.
+System.Exception: Cannot open database "QuanLyPhongKham" requested by the login. The login failed.
+Login failed for user 'DESKTOP-MOB0VAK\DO NAM THANH'.
+   at DAL.NguoiDungRepository.LayDanhSachBacSi() in G:\0_Năm3\hướng dịch vụ\PHongkhamDB\DAL\NguoiDungRepository.cs:line 48
+   at BLL.NguoiDungBusiness.LayDanhSachBacSi() in G:\0_Năm3\hướng dịch vụ\PHongkhamDB\BLL\NguoiDungBusiness.cs:line 53
+   at API.Controllers.NguoiDungController.LayDanhSachBacSi() in G:\0_Năm3\hướng dịch vụ\PHongkhamDB\Controller\NguoiDungController.cs:line 29
+   at lambda_method3(Closure, Object, Object[])
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.SyncActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeActionMethodAsync()
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeNextActionFilterAsync()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeInnerFilterAsync()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Routing.EndpointMiddleware.<Invoke>g__AwaitRequestTask|7_0(Endpoint endpoint, Task requestTask, ILogger logger)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Swashbuckle.AspNetCore.SwaggerUI.SwaggerUIMiddleware.Invoke(HttpContext httpContext)
+   at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)
+   at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)
+2026-10-14 12:08:17 [INF] Request finished HTTP/2 GET https://localhost:44392/api/NguoiDung/danh-sach-bac-si - 500 null text/plain; charset=utf-8 13270.9136ms
+2026-10-14 12:16:52 [INF] Request starting HTTP/2 GET https://localhost:44392/api/BenhNhan/danh-sach?tuKhoa=nam - null null
+2026-10-14 12:16:52 [INF] Executing endpoint 'API.Controllers.BenhNhanController.LayDanhSach (PHongkhamDB)'
+2026-10-14 12:16:52 [INF] Route matched with {action = "LayDanhSach", controller = "BenhNhan"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult LayDanhSach(System.String) on controller API.Controllers.BenhNhanController (PHongkhamDB).
+2026-10-14 12:17:02 [INF] Executed action API.Controllers.BenhNhanController.LayDanhSach (PHongkhamDB) in 10071.7027ms
+2026-10-14 12:17:02 [INF] Executed endpoint 'API.Controllers.BenhNhanController.LayDanhSach (PHongkhamDB)'
+2026-10-14 12:17:02 [ERR] An unhandled exception has occurred while executing the request.
+System.Exception: Cannot open database "QuanLyPhongKham" requested by the login. The login failed.
+Login failed for user 'DESKTOP-MOB0VAK\DO NAM THANH'.
+   at DAL.BenhNhanRepository.LayDanhSach(String tuKhoa) in G:\0_Năm3\hướng dịch vụ\PHongkhamDB\DAL\BenhNhanRepository.cs:line 31
+   at BLL.BenhNhanBusiness.LayDanhSach(String tuKhoa) in G:\0_Năm3\hướng dịch vụ\PHongkhamDB\BLL\BenhNhanBusiness.cs:line 18
+   at API.Controllers.BenhNhanController.LayDanhSach(String tuKhoa) in G:\0_Năm3\hướng dịch vụ\PHongkhamDB\Controller\BenhNhanController.cs:line 20
+   at lambda_method5(Closure, Object, Object[])
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.SyncActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeActionMethodAsync()
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeNextActionFilterAsync()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeInnerFilterAsync()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Routing.EndpointMiddleware.<Invoke>g__AwaitRequestTask|7_0(Endpoint endpoint, Task requestTask, ILogger logger)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Swashbuckle.AspNetCore.SwaggerUI.SwaggerUIMiddleware.Invoke(HttpContext httpContext)
+   at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)
+   at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)
+2026-10-14 12:17:02 [INF] Request finished HTTP/2 GET https://localhost:44392/api/BenhNhan/danh-sach?tuKhoa=nam - 500 null text/plain; charset=utf-8 10108.0382ms
+2026-10-14 12:18:50 [INF] Request starting HTTP/2 GET https://localhost:44392/api/BenhNhan/danh-sach?tuKhoa=A - null null
+2026-10-14 12:18:50 [INF] Executing endpoint 'API.Controllers.BenhNhanController.LayDanhSach (PHongkhamDB)'
+2026-10-14 12:18:50 [INF] Route matched with {action = "LayDanhSach", controller = "BenhNhan"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult LayDanhSach(System.String) on controller API.Controllers.BenhNhanController (PHongkhamDB).
+2026-10-14 12:19:00 [INF] Executed action API.Controllers.BenhNhanController.LayDanhSach (PHongkhamDB) in 10026.5932ms
+2026-10-14 12:19:00 [INF] Executed endpoint 'API.Controllers.BenhNhanController.LayDanhSach (PHongkhamDB)'
+2026-10-14 12:19:00 [ERR] An unhandled exception has occurred while executing the request.
+System.Exception: Cannot open database "QuanLyPhongKham" requested by the login. The login failed.
+Login failed for user 'DESKTOP-MOB0VAK\DO NAM THANH'.
+   at DAL.BenhNhanRepository.LayDanhSach(String tuKhoa) in G:\0_Năm3\hướng dịch vụ\PHongkhamDB\DAL\BenhNhanRepository.cs:line 31
+   at BLL.BenhNhanBusiness.LayDanhSach(String tuKhoa) in G:\0_Năm3\hướng dịch vụ\PHongkhamDB\BLL\BenhNhanBusiness.cs:line 18
+   at API.Controllers.BenhNhanController.LayDanhSach(String tuKhoa) in G:\0_Năm3\hướng dịch vụ\PHongkhamDB\Controller\BenhNhanController.cs:line 20
+   at lambda_method5(Closure, Object, Object[])
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.SyncActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeActionMethodAsync()
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeNextActionFilterAsync()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeInnerFilterAsync()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Routing.EndpointMiddleware.<Invoke>g__AwaitRequestTask|7_0(Endpoint endpoint, Task requestTask, ILogger logger)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Swashbuckle.AspNetCore.SwaggerUI.SwaggerUIMiddleware.Invoke(HttpContext httpContext)
+   at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)
+   at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)
+2026-10-14 12:19:00 [INF] Request finished HTTP/2 GET https://localhost:44392/api/BenhNhan/danh-sach?tuKhoa=A - 500 null text/plain; charset=utf-8 10035.7376ms
+2026-10-14 12:19:17 [INF] Request starting HTTP/2 GET https://localhost:44392/api/BenhNhan/danh-sach?tuKhoa=Nam - null null
+2026-10-14 12:19:17 [INF] Executing endpoint 'API.Controllers.BenhNhanController.LayDanhSach (PHongkhamDB)'
+2026-10-14 12:19:17 [INF] Route matched with {action = "LayDanhSach", controller = "BenhNhan"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult LayDanhSach(System.String) on controller API.Controllers.BenhNhanController (PHongkhamDB).
+2026-10-14 12:19:27 [INF] Executed action API.Controllers.BenhNhanController.LayDanhSach (PHongkhamDB) in 10059.723ms
+2026-10-14 12:19:27 [INF] Executed endpoint 'API.Controllers.BenhNhanController.LayDanhSach (PHongkhamDB)'
+2026-10-14 12:19:27 [ERR] An unhandled exception has occurred while executing the request.
+System.Exception: Cannot open database "QuanLyPhongKham" requested by the login. The login failed.
+Login failed for user 'DESKTOP-MOB0VAK\DO NAM THANH'.
+   at DAL.BenhNhanRepository.LayDanhSach(String tuKhoa) in G:\0_Năm3\hướng dịch vụ\PHongkhamDB\DAL\BenhNhanRepository.cs:line 31
+   at BLL.BenhNhanBusiness.LayDanhSach(String tuKhoa) in G:\0_Năm3\hướng dịch vụ\PHongkhamDB\BLL\BenhNhanBusiness.cs:line 18
+   at API.Controllers.BenhNhanController.LayDanhSach(String tuKhoa) in G:\0_Năm3\hướng dịch vụ\PHongkhamDB\Controller\BenhNhanController.cs:line 20
+   at lambda_method5(Closure, Object, Object[])
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.SyncActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeActionMethodAsync()
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeNextActionFilterAsync()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeInnerFilterAsync()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Routing.EndpointMiddleware.<Invoke>g__AwaitRequestTask|7_0(Endpoint endpoint, Task requestTask, ILogger logger)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Swashbuckle.AspNetCore.SwaggerUI.SwaggerUIMiddleware.Invoke(HttpContext httpContext)
+   at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)
+   at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)
+2026-10-14 12:19:27 [INF] Request finished HTTP/2 GET https://localhost:44392/api/BenhNhan/danh-sach?tuKhoa=Nam - 500 null text/plain; charset=utf-8 10064.6738ms

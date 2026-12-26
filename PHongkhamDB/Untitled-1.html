@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trang Chủ - Cửa Hàng Thực Phẩm Sạch</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Thanh điều hướng (Header & Navbar) -->
+    <header>
+        <div class="logo">🌿 FreshFood Store</div>
+        <nav>
+            <ul>
+                <li><a href="index.html" class="active">Trang chủ</a></li>
+                <li><a href="#products">Sản phẩm</a></li>
+                <li><a href="cart.html">Giỏ hàng (<span id="cart-count">0</span>)</a></li>
+                <li><a href="orders.html">Lịch sử đơn hàng</a></li>
+                <li><a href="admin.html">Quản trị (Admin)</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Nội dung chính -->
+    <main>
+        <!-- Banner giới thiệu -->
+        <section class="banner">
+            <h1>Thực Phẩm Tươi Sạch Mỗi Ngày</h1>
+            <p>Cung cấp rau củ, thịt cá tươi ngon, đảm bảo an toàn vệ sinh cho gia đình bạn.</p>
+        </section>
+
+        <!-- Khung tìm kiếm và lọc sản phẩm -->
+        <section class="filter-section">
+            <input type="text" id="search-box" placeholder="Tìm kiếm tên thực phẩm...">
+            <select id="category-filter">
+                <option value="all">Tất cả danh mục</option>
+                <option value="raucu">Rau củ quả</option>
+                <option value="thitca">Thịt cá tươi sống</option>
+                <option value="dokho">Đồ đóng hộp & Đồ khô</option>
+            </select>
+        </section>
+
+        <!-- Danh sách sản phẩm (Product Grid) -->
+        <section id="products" class="product-grid">
+            <!-- Sản phẩm mẫu 1 -->
+            <div class="product-card" data-category="raucu">
+                <img src="https://images.unsplash.com/photo-1540420773420-3366772f4999?w=300" alt="Rau cải ngọt">
+                <h3>Rau cải ngọt hữu cơ</h3>
+                <p class="price">15.000 đ / bó</p>
+                <button onclick="addToCart('Rau cải ngọt hữu cơ', 15000, 'bó')">Thêm vào giỏ</button>
+            </div>
+
+            <!-- Sản phẩm mẫu 2 -->
+            <div class="product-card" data-category="thitca">
+                <img src="https://images.unsplash.com/photo-1603048588665-791ca8aea617?w=300" alt="Thịt bò sạch">
+                <h3>Thịt bò phi lê tươi</h3>
+                <p class="price">250.000 đ / kg</p>
+                <button onclick="addToCart('Thịt bò phi lê tươi', 250000, 'kg')">Thêm vào giỏ</button>
+            </div>
+
+            <!-- Sản phẩm mẫu 3 -->
+            <div class="product-card" data-category="dokho">
+                <img src="https://images.unsplash.com/photo-1586201375761-83865001e31c?w=300" alt="Ngô ngọt đóng hộp">
+                <h3>Ngô ngọt đóng hộp</h3>
+                <p class="price">28.000 đ / hộp</p>
+                <button onclick="addToCart('Ngô ngọt đóng hộp', 28000, 'hộp')">Thêm vào giỏ</button>
+            </div>
+        </section>
+    </main>
+
+    <!-- Chân trang -->
+    <footer>
+        <p>&copy; 2026 - Website Kinh Doanh Thực Phẩm Trực Tuyến (Web Tĩnh)</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

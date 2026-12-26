@@ -1,0 +1,46 @@
+2026-10-28 09:49:07 [INF] User profile is available. Using 'C:\Users\DO NAM THANH\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-10-28 09:49:07 [INF] Request starting HTTP/2 GET https://localhost:44392/swagger - null null
+2026-10-28 09:49:07 [INF] Application started. Press Ctrl+C to shut down.
+2026-10-28 09:49:07 [INF] Hosting environment: Development
+2026-10-28 09:49:07 [INF] Content root path: G:\0_Năm3\hướng dịch vụ\PHongkhamDB
+2026-10-28 09:49:33 [INF] User profile is available. Using 'C:\Users\DO NAM THANH\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-10-28 09:49:33 [INF] Request starting HTTP/2 GET https://localhost:44392/swagger - null null
+2026-10-28 09:49:33 [INF] Application started. Press Ctrl+C to shut down.
+2026-10-28 09:49:33 [INF] Hosting environment: Development
+2026-10-28 09:49:33 [INF] Content root path: G:\0_Năm3\hướng dịch vụ\PHongkhamDB
+2026-10-28 09:49:33 [INF] Request starting HTTP/2 GET https://localhost:44392/swagger/index.html - null null
+2026-10-28 09:49:33 [INF] Request finished HTTP/2 GET https://localhost:44392/swagger - 301 null null 239.1719ms
+2026-10-28 09:49:33 [INF] Request finished HTTP/2 GET https://localhost:44392/swagger/index.html - 200 null text/html;charset=utf-8 102.2099ms
+2026-10-28 09:49:33 [INF] Request starting HTTP/2 GET https://localhost:44392/swagger/swagger-ui.css - null null
+2026-10-28 09:49:33 [INF] Request starting HTTP/2 GET https://localhost:44392/swagger/swagger-ui-bundle.js - null null
+2026-10-28 09:49:33 [INF] Request starting HTTP/2 GET https://localhost:44392/swagger/swagger-ui-standalone-preset.js - null null
+2026-10-28 09:49:33 [INF] Request starting HTTP/2 GET https://localhost:44392/_framework/aspnetcore-browser-refresh.js - null null
+2026-10-28 09:49:33 [INF] Request starting HTTP/2 GET https://localhost:44392/_vs/browserLink - null null
+2026-10-28 09:49:33 [INF] Request finished HTTP/2 GET https://localhost:44392/_framework/aspnetcore-browser-refresh.js - 200 16507 application/javascript; charset=utf-8 7.8435ms
+2026-10-28 09:49:33 [INF] Sending file. Request path: '/swagger-ui.css'. Physical path: 'N/A'
+2026-10-28 09:49:33 [INF] Sending file. Request path: '/swagger-ui-standalone-preset.js'. Physical path: 'N/A'
+2026-10-28 09:49:33 [INF] Request finished HTTP/2 GET https://localhost:44392/swagger/swagger-ui.css - 200 152034 text/css 67.3541ms
+2026-10-28 09:49:33 [INF] Request finished HTTP/2 GET https://localhost:44392/swagger/swagger-ui-standalone-preset.js - 200 230280 text/javascript 69.9632ms
+2026-10-28 09:49:33 [INF] Sending file. Request path: '/swagger-ui-bundle.js'. Physical path: 'N/A'
+2026-10-28 09:49:33 [INF] Request finished HTTP/2 GET https://localhost:44392/swagger/swagger-ui-bundle.js - 200 1456926 text/javascript 106.6575ms
+2026-10-28 09:49:33 [INF] Request finished HTTP/2 GET https://localhost:44392/_vs/browserLink - 200 null text/javascript; charset=UTF-8 111.0195ms
+2026-10-28 09:49:33 [INF] Request starting HTTP/2 GET https://localhost:44392/swagger/v1/swagger.json - null null
+2026-10-28 09:49:33 [INF] Request starting HTTP/2 GET https://localhost:44392/swagger/favicon-32x32.png - null null
+2026-10-28 09:49:33 [INF] Sending file. Request path: '/favicon-32x32.png'. Physical path: 'N/A'
+2026-10-28 09:49:33 [INF] Request finished HTTP/2 GET https://localhost:44392/swagger/favicon-32x32.png - 200 628 image/png 1.3784ms
+2026-10-28 09:49:33 [INF] Request finished HTTP/2 GET https://localhost:44392/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 23.2811ms
+2026-10-28 09:50:42 [INF] Request starting HTTP/2 POST https://localhost:44392/api/BenhNhan/them - application/json 248
+2026-10-28 09:50:42 [INF] CORS policy execution successful.
+2026-10-28 09:50:43 [INF] Executing endpoint 'API.Controllers.BenhNhanController.Them (PHongkhamDB)'
+2026-10-28 09:50:43 [INF] Route matched with {action = "Them", controller = "BenhNhan"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Them(Model.BenhNhanModel) on controller API.Controllers.BenhNhanController (PHongkhamDB).
+2026-10-28 09:50:43 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType0`1[[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-10-28 09:50:43 [INF] Executed action API.Controllers.BenhNhanController.Them (PHongkhamDB) in 430.6433ms
+2026-10-28 09:50:43 [INF] Executed endpoint 'API.Controllers.BenhNhanController.Them (PHongkhamDB)'
+2026-10-28 09:50:43 [INF] Request finished HTTP/2 POST https://localhost:44392/api/BenhNhan/them - 200 null application/json; charset=utf-8 1513.2952ms
+2026-10-28 09:51:37 [INF] Request starting HTTP/2 POST https://localhost:44392/api/BenhNhan/them - application/json 258
+2026-10-28 09:51:37 [INF] Executing endpoint 'API.Controllers.BenhNhanController.Them (PHongkhamDB)'
+2026-10-28 09:51:37 [INF] Route matched with {action = "Them", controller = "BenhNhan"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Them(Model.BenhNhanModel) on controller API.Controllers.BenhNhanController (PHongkhamDB).
+2026-10-28 09:51:37 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType0`1[[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-10-28 09:51:37 [INF] Executed action API.Controllers.BenhNhanController.Them (PHongkhamDB) in 20.2712ms
+2026-10-28 09:51:37 [INF] Executed endpoint 'API.Controllers.BenhNhanController.Them (PHongkhamDB)'
+2026-10-28 09:51:37 [INF] Request finished HTTP/2 POST https://localhost:44392/api/BenhNhan/them - 200 null application/json; charset=utf-8 32.1231ms

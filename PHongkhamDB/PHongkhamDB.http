@@ -1,0 +1,6 @@
+@PHongkhamDB_HostAddress = http://localhost:5134
+
+GET {{PHongkhamDB_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

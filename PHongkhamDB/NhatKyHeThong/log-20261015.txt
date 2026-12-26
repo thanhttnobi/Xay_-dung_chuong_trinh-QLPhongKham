@@ -1,0 +1,811 @@
+2026-10-15 09:04:38 [INF] User profile is available. Using 'C:\Users\DO NAM THANH\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-10-15 09:04:38 [INF] Request starting HTTP/2 GET https://localhost:44392/swagger/index.html - null null
+2026-10-15 09:04:38 [INF] Application started. Press Ctrl+C to shut down.
+2026-10-15 09:04:38 [INF] Hosting environment: Development
+2026-10-15 09:04:38 [INF] Content root path: G:\0_Năm3\hướng dịch vụ\PHongkhamDB
+2026-10-15 09:04:39 [INF] Request starting HTTP/2 GET https://localhost:44392/_framework/aspnetcore-browser-refresh.js - null null
+2026-10-15 09:04:39 [INF] Request starting HTTP/2 GET https://localhost:44392/_vs/browserLink - null null
+2026-10-15 09:04:39 [INF] Request finished HTTP/2 GET https://localhost:44392/swagger/index.html - 200 null text/html;charset=utf-8 815.7523ms
+2026-10-15 09:04:39 [INF] Request finished HTTP/2 GET https://localhost:44392/_framework/aspnetcore-browser-refresh.js - 200 16507 application/javascript; charset=utf-8 7.7285ms
+2026-10-15 09:04:39 [INF] Request finished HTTP/2 GET https://localhost:44392/_vs/browserLink - 200 null text/javascript; charset=UTF-8 94.5228ms
+2026-10-15 09:04:39 [INF] Request starting HTTP/2 GET https://localhost:44392/swagger/v1/swagger.json - null null
+2026-10-15 09:04:39 [INF] Request finished HTTP/2 GET https://localhost:44392/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 23.4419ms
+2026-10-15 09:12:05 [INF] Request starting HTTP/2 GET https://localhost:44392/api/BenhNhan/danh-sach?tuKhoa=A - null null
+2026-10-15 09:12:07 [INF] Executing endpoint 'API.Controllers.BenhNhanController.LayDanhSach (PHongkhamDB)'
+2026-10-15 09:12:07 [INF] Route matched with {action = "LayDanhSach", controller = "BenhNhan"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult LayDanhSach(System.String) on controller API.Controllers.BenhNhanController (PHongkhamDB).
+2026-10-15 09:12:18 [INF] Executed action API.Controllers.BenhNhanController.LayDanhSach (PHongkhamDB) in 10380.5811ms
+2026-10-15 09:12:18 [INF] Executed endpoint 'API.Controllers.BenhNhanController.LayDanhSach (PHongkhamDB)'
+2026-10-15 09:12:18 [ERR] An unhandled exception has occurred while executing the request.
+System.Exception: Cannot open database "QuanLyPhongKham" requested by the login. The login failed.
+Login failed for user 'DESKTOP-MOB0VAK\DO NAM THANH'.
+   at DAL.BenhNhanRepository.LayDanhSach(String tuKhoa) in G:\0_Năm3\hướng dịch vụ\PHongkhamDB\DAL\BenhNhanRepository.cs:line 31
+   at BLL.BenhNhanBusiness.LayDanhSach(String tuKhoa) in G:\0_Năm3\hướng dịch vụ\PHongkhamDB\BLL\BenhNhanBusiness.cs:line 18
+   at API.Controllers.BenhNhanController.LayDanhSach(String tuKhoa) in G:\0_Năm3\hướng dịch vụ\PHongkhamDB\Controller\BenhNhanController.cs:line 20
+   at lambda_method3(Closure, Object, Object[])
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.SyncActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeActionMethodAsync()
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeNextActionFilterAsync()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeInnerFilterAsync()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Routing.EndpointMiddleware.<Invoke>g__AwaitRequestTask|7_0(Endpoint endpoint, Task requestTask, ILogger logger)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Swashbuckle.AspNetCore.SwaggerUI.SwaggerUIMiddleware.Invoke(HttpContext httpContext)
+   at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)
+   at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)
+2026-10-15 09:12:18 [INF] Request finished HTTP/2 GET https://localhost:44392/api/BenhNhan/danh-sach?tuKhoa=A - 500 null text/plain; charset=utf-8 12842.1684ms
+2026-10-15 09:12:32 [INF] Request starting HTTP/2 GET https://localhost:44392/api/BenhNhan/danh-sach?tuKhoa=%C4%90%E1%BB%97%20Nam%20A - null null
+2026-10-15 09:12:32 [INF] Executing endpoint 'API.Controllers.BenhNhanController.LayDanhSach (PHongkhamDB)'
+2026-10-15 09:12:32 [INF] Route matched with {action = "LayDanhSach", controller = "BenhNhan"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult LayDanhSach(System.String) on controller API.Controllers.BenhNhanController (PHongkhamDB).
+2026-10-15 09:12:42 [INF] Executed action API.Controllers.BenhNhanController.LayDanhSach (PHongkhamDB) in 10044.9104ms
+2026-10-15 09:12:42 [INF] Executed endpoint 'API.Controllers.BenhNhanController.LayDanhSach (PHongkhamDB)'
+2026-10-15 09:12:42 [ERR] An unhandled exception has occurred while executing the request.
+System.Exception: Cannot open database "QuanLyPhongKham" requested by the login. The login failed.
+Login failed for user 'DESKTOP-MOB0VAK\DO NAM THANH'.
+   at DAL.BenhNhanRepository.LayDanhSach(String tuKhoa) in G:\0_Năm3\hướng dịch vụ\PHongkhamDB\DAL\BenhNhanRepository.cs:line 31
+   at BLL.BenhNhanBusiness.LayDanhSach(String tuKhoa) in G:\0_Năm3\hướng dịch vụ\PHongkhamDB\BLL\BenhNhanBusiness.cs:line 18
+   at API.Controllers.BenhNhanController.LayDanhSach(String tuKhoa) in G:\0_Năm3\hướng dịch vụ\PHongkhamDB\Controller\BenhNhanController.cs:line 20
+   at lambda_method3(Closure, Object, Object[])
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.SyncActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeActionMethodAsync()
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeNextActionFilterAsync()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeInnerFilterAsync()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Routing.EndpointMiddleware.<Invoke>g__AwaitRequestTask|7_0(Endpoint endpoint, Task requestTask, ILogger logger)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Swashbuckle.AspNetCore.SwaggerUI.SwaggerUIMiddleware.Invoke(HttpContext httpContext)
+   at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)
+   at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)
+2026-10-15 09:12:42 [INF] Request finished HTTP/2 GET https://localhost:44392/api/BenhNhan/danh-sach?tuKhoa=%C4%90%E1%BB%97%20Nam%20A - 500 null text/plain; charset=utf-8 10055.3502ms
+2026-10-15 09:16:16 [INF] Request starting HTTP/2 POST https://localhost:44392/api/BenhNhan/them - application/json 255
+2026-10-15 09:16:16 [INF] CORS policy execution successful.
+2026-10-15 09:16:16 [INF] Executing endpoint 'API.Controllers.BenhNhanController.Them (PHongkhamDB)'
+2026-10-15 09:16:16 [INF] Route matched with {action = "Them", controller = "BenhNhan"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Them(Model.BenhNhanModel) on controller API.Controllers.BenhNhanController (PHongkhamDB).
+2026-10-15 09:16:16 [INF] Executing BadRequestObjectResult, writing value of type 'Microsoft.AspNetCore.Mvc.ValidationProblemDetails'.
+2026-10-15 09:16:16 [INF] Executed action API.Controllers.BenhNhanController.Them (PHongkhamDB) in 89.2724ms
+2026-10-15 09:16:16 [INF] Executed endpoint 'API.Controllers.BenhNhanController.Them (PHongkhamDB)'
+2026-10-15 09:16:16 [INF] Request finished HTTP/2 POST https://localhost:44392/api/BenhNhan/them - 400 null application/problem+json; charset=utf-8 104.1988ms
+2026-10-15 09:16:50 [INF] Request starting HTTP/2 POST https://localhost:44392/api/BenhNhan/them - application/json 258
+2026-10-15 09:16:50 [INF] CORS policy execution successful.
+2026-10-15 09:16:50 [INF] Executing endpoint 'API.Controllers.BenhNhanController.Them (PHongkhamDB)'
+2026-10-15 09:16:50 [INF] Route matched with {action = "Them", controller = "BenhNhan"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Them(Model.BenhNhanModel) on controller API.Controllers.BenhNhanController (PHongkhamDB).
+2026-10-15 09:16:50 [INF] Executing BadRequestObjectResult, writing value of type 'Microsoft.AspNetCore.Mvc.ValidationProblemDetails'.
+2026-10-15 09:16:50 [INF] Executed action API.Controllers.BenhNhanController.Them (PHongkhamDB) in 7.9486ms
+2026-10-15 09:16:50 [INF] Executed endpoint 'API.Controllers.BenhNhanController.Them (PHongkhamDB)'
+2026-10-15 09:16:50 [INF] Request finished HTTP/2 POST https://localhost:44392/api/BenhNhan/them - 400 null application/problem+json; charset=utf-8 11.0476ms
+2026-10-15 09:16:51 [INF] Request starting HTTP/2 POST https://localhost:44392/api/BenhNhan/them - application/json 258
+2026-10-15 09:16:51 [INF] CORS policy execution successful.
+2026-10-15 09:16:51 [INF] Executing endpoint 'API.Controllers.BenhNhanController.Them (PHongkhamDB)'
+2026-10-15 09:16:51 [INF] Route matched with {action = "Them", controller = "BenhNhan"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Them(Model.BenhNhanModel) on controller API.Controllers.BenhNhanController (PHongkhamDB).
+2026-10-15 09:16:51 [INF] Executing BadRequestObjectResult, writing value of type 'Microsoft.AspNetCore.Mvc.ValidationProblemDetails'.
+2026-10-15 09:16:51 [INF] Executed action API.Controllers.BenhNhanController.Them (PHongkhamDB) in 2.4362ms
+2026-10-15 09:16:51 [INF] Executed endpoint 'API.Controllers.BenhNhanController.Them (PHongkhamDB)'
+2026-10-15 09:16:51 [INF] Request finished HTTP/2 POST https://localhost:44392/api/BenhNhan/them - 400 null application/problem+json; charset=utf-8 3.9875ms
+2026-10-15 09:17:02 [INF] Request starting HTTP/2 POST https://localhost:44392/api/BenhNhan/them - application/json 258
+2026-10-15 09:17:02 [INF] CORS policy execution successful.
+2026-10-15 09:17:02 [INF] Executing endpoint 'API.Controllers.BenhNhanController.Them (PHongkhamDB)'
+2026-10-15 09:17:02 [INF] Route matched with {action = "Them", controller = "BenhNhan"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Them(Model.BenhNhanModel) on controller API.Controllers.BenhNhanController (PHongkhamDB).
+2026-10-15 09:17:02 [INF] Executing BadRequestObjectResult, writing value of type 'Microsoft.AspNetCore.Mvc.ValidationProblemDetails'.
+2026-10-15 09:17:02 [INF] Executed action API.Controllers.BenhNhanController.Them (PHongkhamDB) in 1.274ms
+2026-10-15 09:17:02 [INF] Executed endpoint 'API.Controllers.BenhNhanController.Them (PHongkhamDB)'
+2026-10-15 09:17:02 [INF] Request finished HTTP/2 POST https://localhost:44392/api/BenhNhan/them - 400 null application/problem+json; charset=utf-8 2.984ms
+2026-10-15 09:17:49 [INF] Request starting HTTP/2 POST https://localhost:44392/api/BenhNhan/them - application/json 257
+2026-10-15 09:17:49 [INF] CORS policy execution successful.
+2026-10-15 09:17:49 [INF] Executing endpoint 'API.Controllers.BenhNhanController.Them (PHongkhamDB)'
+2026-10-15 09:17:49 [INF] Route matched with {action = "Them", controller = "BenhNhan"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Them(Model.BenhNhanModel) on controller API.Controllers.BenhNhanController (PHongkhamDB).
+2026-10-15 09:17:59 [INF] Executed action API.Controllers.BenhNhanController.Them (PHongkhamDB) in 10056.7519ms
+2026-10-15 09:17:59 [INF] Executed endpoint 'API.Controllers.BenhNhanController.Them (PHongkhamDB)'
+2026-10-15 09:17:59 [ERR] An unhandled exception has occurred while executing the request.
+System.Data.SqlClient.SqlException (0x80131904): Cannot open database "QuanLyPhongKham" requested by the login. The login failed.
+Login failed for user 'DESKTOP-MOB0VAK\DO NAM THANH'.
+   at DAL.BenhNhanRepository.Them(BenhNhanModel model) in G:\0_Năm3\hướng dịch vụ\PHongkhamDB\DAL\BenhNhanRepository.cs:line 72
+   at BLL.BenhNhanBusiness.Them(BenhNhanModel model) in G:\0_Năm3\hướng dịch vụ\PHongkhamDB\BLL\BenhNhanBusiness.cs:line 28
+   at API.Controllers.BenhNhanController.Them(BenhNhanModel model) in G:\0_Năm3\hướng dịch vụ\PHongkhamDB\Controller\BenhNhanController.cs:line 32
+   at lambda_method5(Closure, Object, Object[])
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.SyncActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeActionMethodAsync()
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeNextActionFilterAsync()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeInnerFilterAsync()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Routing.EndpointMiddleware.<Invoke>g__AwaitRequestTask|7_0(Endpoint endpoint, Task requestTask, ILogger logger)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Swashbuckle.AspNetCore.SwaggerUI.SwaggerUIMiddleware.Invoke(HttpContext httpContext)
+   at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)
+   at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)
+ClientConnectionId:4980febb-cd89-43c3-8761-a82097291725
+Error Number:4060,State:1,Class:11
+2026-10-15 09:17:59 [INF] Request finished HTTP/2 POST https://localhost:44392/api/BenhNhan/them - 500 null text/plain; charset=utf-8 10068.325ms
+2026-10-15 09:30:32 [INF] Request starting HTTP/2 GET https://localhost:44392/swagger/index.html - null null
+2026-10-15 09:30:32 [INF] Request finished HTTP/2 GET https://localhost:44392/swagger/index.html - 200 null text/html;charset=utf-8 30.8715ms
+2026-10-15 09:30:32 [INF] Request starting HTTP/2 GET https://localhost:44392/_framework/aspnetcore-browser-refresh.js - null null
+2026-10-15 09:30:32 [INF] Request starting HTTP/2 GET https://localhost:44392/_vs/browserLink - null null
+2026-10-15 09:30:32 [INF] Request finished HTTP/2 GET https://localhost:44392/_framework/aspnetcore-browser-refresh.js - 200 16507 application/javascript; charset=utf-8 1.3912ms
+2026-10-15 09:30:32 [INF] Request finished HTTP/2 GET https://localhost:44392/_vs/browserLink - 200 null text/javascript; charset=UTF-8 14.4943ms
+2026-10-15 09:30:32 [INF] Request starting HTTP/2 GET https://localhost:44392/swagger/v1/swagger.json - null null
+2026-10-15 09:30:32 [INF] Request finished HTTP/2 GET https://localhost:44392/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 19.1982ms
+2026-10-15 09:31:56 [INF] Request starting HTTP/2 POST https://localhost:44392/api/BenhNhan/them - application/json 242
+2026-10-15 09:31:56 [INF] CORS policy execution successful.
+2026-10-15 09:31:56 [INF] Executing endpoint 'API.Controllers.BenhNhanController.Them (PHongkhamDB)'
+2026-10-15 09:31:56 [INF] Route matched with {action = "Them", controller = "BenhNhan"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Them(Model.BenhNhanModel) on controller API.Controllers.BenhNhanController (PHongkhamDB).
+2026-10-15 09:31:56 [INF] Executed action API.Controllers.BenhNhanController.Them (PHongkhamDB) in 13.8446ms
+2026-10-15 09:31:56 [INF] Executed endpoint 'API.Controllers.BenhNhanController.Them (PHongkhamDB)'
+2026-10-15 09:31:56 [ERR] An unhandled exception has occurred while executing the request.
+System.Data.SqlClient.SqlException (0x80131904): Login failed for user 'phongkham_user'.
+   at DAL.BenhNhanRepository.Them(BenhNhanModel model) in G:\0_Năm3\hướng dịch vụ\PHongkhamDB\DAL\BenhNhanRepository.cs:line 72
+   at BLL.BenhNhanBusiness.Them(BenhNhanModel model) in G:\0_Năm3\hướng dịch vụ\PHongkhamDB\BLL\BenhNhanBusiness.cs:line 28
+   at API.Controllers.BenhNhanController.Them(BenhNhanModel model) in G:\0_Năm3\hướng dịch vụ\PHongkhamDB\Controller\BenhNhanController.cs:line 32
+   at lambda_method5(Closure, Object, Object[])
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.SyncActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeActionMethodAsync()
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeNextActionFilterAsync()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeInnerFilterAsync()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Routing.EndpointMiddleware.<Invoke>g__AwaitRequestTask|7_0(Endpoint endpoint, Task requestTask, ILogger logger)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Swashbuckle.AspNetCore.SwaggerUI.SwaggerUIMiddleware.Invoke(HttpContext httpContext)
+   at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)
+   at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)
+ClientConnectionId:3faf2783-7bdc-4c45-8ae7-ea7f0fef186b
+Error Number:18456,State:1,Class:14
+2026-10-15 09:31:56 [INF] Request finished HTTP/2 POST https://localhost:44392/api/BenhNhan/them - 500 null text/plain; charset=utf-8 18.3031ms
+2026-10-15 09:37:16 [INF] Request starting HTTP/2 POST https://localhost:44392/api/BenhNhan/them - application/json 242
+2026-10-15 09:37:16 [INF] CORS policy execution successful.
+2026-10-15 09:37:16 [INF] Executing endpoint 'API.Controllers.BenhNhanController.Them (PHongkhamDB)'
+2026-10-15 09:37:16 [INF] Route matched with {action = "Them", controller = "BenhNhan"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Them(Model.BenhNhanModel) on controller API.Controllers.BenhNhanController (PHongkhamDB).
+2026-10-15 09:37:16 [INF] Executed action API.Controllers.BenhNhanController.Them (PHongkhamDB) in 33.4561ms
+2026-10-15 09:37:16 [INF] Executed endpoint 'API.Controllers.BenhNhanController.Them (PHongkhamDB)'
+2026-10-15 09:37:16 [ERR] An unhandled exception has occurred while executing the request.
+System.Data.SqlClient.SqlException (0x80131904): Login failed for user 'phongkham_user'.
+   at DAL.BenhNhanRepository.Them(BenhNhanModel model) in G:\0_Năm3\hướng dịch vụ\PHongkhamDB\DAL\BenhNhanRepository.cs:line 72
+   at BLL.BenhNhanBusiness.Them(BenhNhanModel model) in G:\0_Năm3\hướng dịch vụ\PHongkhamDB\BLL\BenhNhanBusiness.cs:line 28
+   at API.Controllers.BenhNhanController.Them(BenhNhanModel model) in G:\0_Năm3\hướng dịch vụ\PHongkhamDB\Controller\BenhNhanController.cs:line 32
+   at lambda_method5(Closure, Object, Object[])
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.SyncActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeActionMethodAsync()
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeNextActionFilterAsync()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeInnerFilterAsync()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Routing.EndpointMiddleware.<Invoke>g__AwaitRequestTask|7_0(Endpoint endpoint, Task requestTask, ILogger logger)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Swashbuckle.AspNetCore.SwaggerUI.SwaggerUIMiddleware.Invoke(HttpContext httpContext)
+   at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)
+   at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)
+ClientConnectionId:f1011cd5-cd85-4f2a-b1a7-2733817bcc79
+Error Number:18456,State:1,Class:14
+2026-10-15 09:37:16 [INF] Request finished HTTP/2 POST https://localhost:44392/api/BenhNhan/them - 500 null text/plain; charset=utf-8 40.6129ms
+2026-10-15 09:37:38 [INF] User profile is available. Using 'C:\Users\DO NAM THANH\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-10-15 09:37:39 [INF] Request starting HTTP/2 GET https://localhost:44392/swagger/index.html - null null
+2026-10-15 09:37:39 [INF] Application started. Press Ctrl+C to shut down.
+2026-10-15 09:37:39 [INF] Hosting environment: Development
+2026-10-15 09:37:39 [INF] Content root path: G:\0_Năm3\hướng dịch vụ\PHongkhamDB
+2026-10-15 09:37:39 [INF] Request finished HTTP/2 GET https://localhost:44392/swagger/index.html - 200 null text/html;charset=utf-8 126.841ms
+2026-10-15 09:37:39 [INF] Request starting HTTP/2 GET https://localhost:44392/_framework/aspnetcore-browser-refresh.js - null null
+2026-10-15 09:37:39 [INF] Request finished HTTP/2 GET https://localhost:44392/_framework/aspnetcore-browser-refresh.js - 200 16507 application/javascript; charset=utf-8 3.5123ms
+2026-10-15 09:37:39 [INF] Request starting HTTP/2 GET https://localhost:44392/_vs/browserLink - null null
+2026-10-15 09:37:39 [INF] Request finished HTTP/2 GET https://localhost:44392/_vs/browserLink - 200 null text/javascript; charset=UTF-8 33.7497ms
+2026-10-15 09:37:39 [INF] Request starting HTTP/2 GET https://localhost:44392/swagger/v1/swagger.json - null null
+2026-10-15 09:37:39 [INF] Request finished HTTP/2 GET https://localhost:44392/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 25.3069ms
+2026-10-15 09:39:01 [INF] Request starting HTTP/2 POST https://localhost:44392/api/BenhNhan/them - application/json 251
+2026-10-15 09:39:01 [INF] CORS policy execution successful.
+2026-10-15 09:39:01 [INF] Executing endpoint 'API.Controllers.BenhNhanController.Them (PHongkhamDB)'
+2026-10-15 09:39:01 [INF] Route matched with {action = "Them", controller = "BenhNhan"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Them(Model.BenhNhanModel) on controller API.Controllers.BenhNhanController (PHongkhamDB).
+2026-10-15 09:44:07 [INF] User profile is available. Using 'C:\Users\DO NAM THANH\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-10-15 09:44:07 [INF] Request starting HTTP/2 GET https://localhost:44392/swagger/index.html - null null
+2026-10-15 09:44:08 [INF] Application started. Press Ctrl+C to shut down.
+2026-10-15 09:44:08 [INF] Hosting environment: Development
+2026-10-15 09:44:08 [INF] Content root path: G:\0_Năm3\hướng dịch vụ\PHongkhamDB
+2026-10-15 09:44:08 [INF] Request starting HTTP/2 GET https://localhost:44392/_framework/aspnetcore-browser-refresh.js - null null
+2026-10-15 09:44:08 [INF] Request finished HTTP/2 GET https://localhost:44392/swagger/index.html - 200 null text/html;charset=utf-8 163.7173ms
+2026-10-15 09:44:08 [INF] Request starting HTTP/2 GET https://localhost:44392/_vs/browserLink - null null
+2026-10-15 09:44:08 [INF] Request finished HTTP/2 GET https://localhost:44392/_framework/aspnetcore-browser-refresh.js - 200 16507 application/javascript; charset=utf-8 6.3554ms
+2026-10-15 09:44:08 [INF] Request finished HTTP/2 GET https://localhost:44392/_vs/browserLink - 200 null text/javascript; charset=UTF-8 34.2446ms
+2026-10-15 09:44:08 [INF] Request starting HTTP/2 GET https://localhost:44392/swagger/v1/swagger.json - null null
+2026-10-15 09:44:08 [INF] Request finished HTTP/2 GET https://localhost:44392/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 10.5184ms
+2026-10-15 09:44:25 [INF] Request starting HTTP/2 POST https://localhost:44392/api/BenhNhan/them - application/json 251
+2026-10-15 09:44:25 [INF] CORS policy execution successful.
+2026-10-15 09:44:25 [INF] Executing endpoint 'API.Controllers.BenhNhanController.Them (PHongkhamDB)'
+2026-10-15 09:44:25 [INF] Route matched with {action = "Them", controller = "BenhNhan"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Them(Model.BenhNhanModel) on controller API.Controllers.BenhNhanController (PHongkhamDB).
+2026-10-15 09:44:43 [INF] User profile is available. Using 'C:\Users\DO NAM THANH\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-10-15 09:44:43 [INF] Request starting HTTP/2 GET https://localhost:44392/swagger/index.html - null null
+2026-10-15 09:44:43 [INF] Application started. Press Ctrl+C to shut down.
+2026-10-15 09:44:43 [INF] Hosting environment: Development
+2026-10-15 09:44:43 [INF] Content root path: G:\0_Năm3\hướng dịch vụ\PHongkhamDB
+2026-10-15 09:44:43 [INF] Request starting HTTP/2 GET https://localhost:44392/_framework/aspnetcore-browser-refresh.js - null null
+2026-10-15 09:44:43 [INF] Request finished HTTP/2 GET https://localhost:44392/swagger/index.html - 200 null text/html;charset=utf-8 145.8113ms
+2026-10-15 09:44:43 [INF] Request starting HTTP/2 GET https://localhost:44392/_vs/browserLink - null null
+2026-10-15 09:44:43 [INF] Request finished HTTP/2 GET https://localhost:44392/_framework/aspnetcore-browser-refresh.js - 200 16507 application/javascript; charset=utf-8 6.4704ms
+2026-10-15 09:44:43 [INF] Request finished HTTP/2 GET https://localhost:44392/_vs/browserLink - 200 null text/javascript; charset=UTF-8 37.4597ms
+2026-10-15 09:44:43 [INF] Request starting HTTP/2 GET https://localhost:44392/swagger/v1/swagger.json - null null
+2026-10-15 09:44:44 [INF] Request finished HTTP/2 GET https://localhost:44392/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 11.4521ms
+2026-10-15 09:46:48 [INF] Request starting HTTP/2 POST https://localhost:44392/api/BenhNhan/them - application/json 246
+2026-10-15 09:46:48 [INF] CORS policy execution successful.
+2026-10-15 09:46:48 [INF] Executing endpoint 'API.Controllers.BenhNhanController.Them (PHongkhamDB)'
+2026-10-15 09:46:49 [INF] Route matched with {action = "Them", controller = "BenhNhan"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Them(Model.BenhNhanModel) on controller API.Controllers.BenhNhanController (PHongkhamDB).
+2026-10-15 09:47:38 [INF] User profile is available. Using 'C:\Users\DO NAM THANH\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-10-15 09:47:38 [INF] Request starting HTTP/2 GET https://localhost:44392/swagger/index.html - null null
+2026-10-15 09:47:38 [INF] Application started. Press Ctrl+C to shut down.
+2026-10-15 09:47:38 [INF] Hosting environment: Development
+2026-10-15 09:47:38 [INF] Content root path: G:\0_Năm3\hướng dịch vụ\PHongkhamDB
+2026-10-15 09:47:38 [INF] Request starting HTTP/2 GET https://localhost:44392/_framework/aspnetcore-browser-refresh.js - null null
+2026-10-15 09:47:38 [INF] Request finished HTTP/2 GET https://localhost:44392/swagger/index.html - 200 null text/html;charset=utf-8 151.5266ms
+2026-10-15 09:47:38 [INF] Request starting HTTP/2 GET https://localhost:44392/_vs/browserLink - null null
+2026-10-15 09:47:38 [INF] Request finished HTTP/2 GET https://localhost:44392/_framework/aspnetcore-browser-refresh.js - 200 16507 application/javascript; charset=utf-8 7.7724ms
+2026-10-15 09:47:38 [INF] Request finished HTTP/2 GET https://localhost:44392/_vs/browserLink - 200 null text/javascript; charset=UTF-8 29.5113ms
+2026-10-15 09:47:38 [INF] Request starting HTTP/2 GET https://localhost:44392/swagger/v1/swagger.json - null null
+2026-10-15 09:47:38 [INF] Request finished HTTP/2 GET https://localhost:44392/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 12.0206ms
+2026-10-15 09:48:45 [INF] User profile is available. Using 'C:\Users\DO NAM THANH\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-10-15 09:48:45 [INF] Request starting HTTP/2 GET https://localhost:44392/swagger/index.html - null null
+2026-10-15 09:48:45 [INF] Application started. Press Ctrl+C to shut down.
+2026-10-15 09:48:45 [INF] Hosting environment: Development
+2026-10-15 09:48:45 [INF] Content root path: G:\0_Năm3\hướng dịch vụ\PHongkhamDB
+2026-10-15 09:48:46 [INF] Request starting HTTP/2 GET https://localhost:44392/_framework/aspnetcore-browser-refresh.js - null null
+2026-10-15 09:48:46 [INF] Request starting HTTP/2 GET https://localhost:44392/_vs/browserLink - null null
+2026-10-15 09:48:46 [INF] Request finished HTTP/2 GET https://localhost:44392/swagger/index.html - 200 null text/html;charset=utf-8 134.8911ms
+2026-10-15 09:48:46 [INF] Request finished HTTP/2 GET https://localhost:44392/_framework/aspnetcore-browser-refresh.js - 200 16507 application/javascript; charset=utf-8 5.8776ms
+2026-10-15 09:48:46 [INF] Request finished HTTP/2 GET https://localhost:44392/_vs/browserLink - 200 null text/javascript; charset=UTF-8 31.7569ms
+2026-10-15 09:48:46 [INF] Request starting HTTP/2 GET https://localhost:44392/swagger/v1/swagger.json - null null
+2026-10-15 09:48:46 [INF] Request finished HTTP/2 GET https://localhost:44392/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 9.2152ms
+2026-10-15 09:49:55 [INF] Request starting HTTP/2 POST https://localhost:44392/api/BenhNhan/them - application/json 255
+2026-10-15 09:49:55 [INF] CORS policy execution successful.
+2026-10-15 09:49:55 [INF] Executing endpoint 'API.Controllers.BenhNhanController.Them (PHongkhamDB)'
+2026-10-15 09:49:55 [INF] Route matched with {action = "Them", controller = "BenhNhan"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Them(Model.BenhNhanModel) on controller API.Controllers.BenhNhanController (PHongkhamDB).
+2026-10-15 09:50:55 [INF] User profile is available. Using 'C:\Users\DO NAM THANH\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-10-15 09:50:55 [INF] Request starting HTTP/2 GET https://localhost:44392/swagger/index.html - null null
+2026-10-15 09:50:55 [INF] Application started. Press Ctrl+C to shut down.
+2026-10-15 09:50:55 [INF] Hosting environment: Development
+2026-10-15 09:50:55 [INF] Content root path: G:\0_Năm3\hướng dịch vụ\PHongkhamDB
+2026-10-15 09:50:55 [INF] Request starting HTTP/2 GET https://localhost:44392/_framework/aspnetcore-browser-refresh.js - null null
+2026-10-15 09:50:55 [INF] Request starting HTTP/2 GET https://localhost:44392/_vs/browserLink - null null
+2026-10-15 09:50:55 [INF] Request finished HTTP/2 GET https://localhost:44392/swagger/index.html - 200 null text/html;charset=utf-8 140.1777ms
+2026-10-15 09:50:55 [INF] Request finished HTTP/2 GET https://localhost:44392/_framework/aspnetcore-browser-refresh.js - 200 16507 application/javascript; charset=utf-8 9.0799ms
+2026-10-15 09:50:55 [INF] Request finished HTTP/2 GET https://localhost:44392/_vs/browserLink - 200 null text/javascript; charset=UTF-8 33.1683ms
+2026-10-15 09:50:55 [INF] Request starting HTTP/2 GET https://localhost:44392/swagger/v1/swagger.json - null null
+2026-10-15 09:50:55 [INF] Request finished HTTP/2 GET https://localhost:44392/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 11.2803ms
+2026-10-15 09:51:32 [INF] Request starting HTTP/2 POST https://localhost:44392/api/BenhNhan/them - application/json 242
+2026-10-15 09:51:32 [INF] CORS policy execution successful.
+2026-10-15 09:51:32 [INF] Executing endpoint 'API.Controllers.BenhNhanController.Them (PHongkhamDB)'
+2026-10-15 09:51:32 [INF] Route matched with {action = "Them", controller = "BenhNhan"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Them(Model.BenhNhanModel) on controller API.Controllers.BenhNhanController (PHongkhamDB).
+2026-10-15 09:54:00 [INF] User profile is available. Using 'C:\Users\DO NAM THANH\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-10-15 09:54:00 [INF] Request starting HTTP/2 GET https://localhost:44392/swagger/index.html - null null
+2026-10-15 09:54:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-10-15 09:54:00 [INF] Hosting environment: Development
+2026-10-15 09:54:00 [INF] Content root path: G:\0_Năm3\hướng dịch vụ\PHongkhamDB
+2026-10-15 09:54:00 [INF] Request starting HTTP/2 GET https://localhost:44392/_framework/aspnetcore-browser-refresh.js - null null
+2026-10-15 09:54:00 [INF] Request finished HTTP/2 GET https://localhost:44392/swagger/index.html - 200 null text/html;charset=utf-8 130.8432ms
+2026-10-15 09:54:00 [INF] Request starting HTTP/2 GET https://localhost:44392/_vs/browserLink - null null
+2026-10-15 09:54:00 [INF] Request finished HTTP/2 GET https://localhost:44392/_framework/aspnetcore-browser-refresh.js - 200 16507 application/javascript; charset=utf-8 8.3694ms
+2026-10-15 09:54:00 [INF] Request finished HTTP/2 GET https://localhost:44392/_vs/browserLink - 200 null text/javascript; charset=UTF-8 34.9191ms
+2026-10-15 09:54:00 [INF] Request starting HTTP/2 GET https://localhost:44392/swagger/v1/swagger.json - null null
+2026-10-15 09:54:00 [INF] Request finished HTTP/2 GET https://localhost:44392/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 30.4929ms
+2026-10-15 09:54:40 [INF] Request starting HTTP/2 POST https://localhost:44392/api/BenhNhan/them - application/json 238
+2026-10-15 09:54:40 [INF] CORS policy execution successful.
+2026-10-15 09:54:40 [INF] Executing endpoint 'API.Controllers.BenhNhanController.Them (PHongkhamDB)'
+2026-10-15 09:54:41 [INF] Route matched with {action = "Them", controller = "BenhNhan"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Them(Model.BenhNhanModel) on controller API.Controllers.BenhNhanController (PHongkhamDB).
+2026-10-15 09:54:41 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType0`1[[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-10-15 09:54:41 [INF] Executed action API.Controllers.BenhNhanController.Them (PHongkhamDB) in 258.8577ms
+2026-10-15 09:54:41 [INF] Executed endpoint 'API.Controllers.BenhNhanController.Them (PHongkhamDB)'
+2026-10-15 09:54:41 [INF] Request finished HTTP/2 POST https://localhost:44392/api/BenhNhan/them - 200 null application/json; charset=utf-8 395.3704ms
+2026-10-15 10:07:17 [INF] Request starting HTTP/2 POST https://localhost:44392/api/BenhNhan/them - application/json 248
+2026-10-15 10:07:17 [INF] Executing endpoint 'API.Controllers.BenhNhanController.Them (PHongkhamDB)'
+2026-10-15 10:07:17 [INF] Route matched with {action = "Them", controller = "BenhNhan"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Them(Model.BenhNhanModel) on controller API.Controllers.BenhNhanController (PHongkhamDB).
+2026-10-15 10:07:17 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType0`1[[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-10-15 10:07:17 [INF] Executed action API.Controllers.BenhNhanController.Them (PHongkhamDB) in 56.3567ms
+2026-10-15 10:07:17 [INF] Executed endpoint 'API.Controllers.BenhNhanController.Them (PHongkhamDB)'
+2026-10-15 10:07:17 [INF] Request finished HTTP/2 POST https://localhost:44392/api/BenhNhan/them - 200 null application/json; charset=utf-8 70.7838ms
+2026-10-15 10:08:36 [INF] Request starting HTTP/2 POST https://localhost:44392/api/BenhNhan/them - application/json 245
+2026-10-15 10:08:36 [INF] CORS policy execution successful.
+2026-10-15 10:08:36 [INF] Executing endpoint 'API.Controllers.BenhNhanController.Them (PHongkhamDB)'
+2026-10-15 10:08:36 [INF] Route matched with {action = "Them", controller = "BenhNhan"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Them(Model.BenhNhanModel) on controller API.Controllers.BenhNhanController (PHongkhamDB).
+2026-10-15 10:09:49 [INF] User profile is available. Using 'C:\Users\DO NAM THANH\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-10-15 10:09:49 [INF] Request starting HTTP/2 GET https://localhost:44392/swagger/index.html - null null
+2026-10-15 10:09:49 [INF] Application started. Press Ctrl+C to shut down.
+2026-10-15 10:09:49 [INF] Hosting environment: Development
+2026-10-15 10:09:49 [INF] Content root path: G:\0_Năm3\hướng dịch vụ\PHongkhamDB
+2026-10-15 10:09:50 [INF] Request starting HTTP/2 GET https://localhost:44392/_framework/aspnetcore-browser-refresh.js - null null
+2026-10-15 10:09:50 [INF] Request starting HTTP/2 GET https://localhost:44392/_vs/browserLink - null null
+2026-10-15 10:09:50 [INF] Request finished HTTP/2 GET https://localhost:44392/swagger/index.html - 200 null text/html;charset=utf-8 200.9683ms
+2026-10-15 10:09:50 [INF] Request finished HTTP/2 GET https://localhost:44392/_framework/aspnetcore-browser-refresh.js - 200 16507 application/javascript; charset=utf-8 7.5768ms
+2026-10-15 10:09:50 [INF] Request finished HTTP/2 GET https://localhost:44392/_vs/browserLink - 200 null text/javascript; charset=UTF-8 51.7371ms
+2026-10-15 10:09:50 [INF] Request starting HTTP/2 GET https://localhost:44392/swagger/v1/swagger.json - null null
+2026-10-15 10:09:50 [INF] Request finished HTTP/2 GET https://localhost:44392/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 22.9356ms
+2026-10-15 10:11:58 [INF] Request starting HTTP/2 POST https://localhost:44392/api/BenhNhan/them - application/json 251
+2026-10-15 10:11:58 [INF] CORS policy execution successful.
+2026-10-15 10:11:58 [INF] Executing endpoint 'API.Controllers.BenhNhanController.Them (PHongkhamDB)'
+2026-10-15 10:11:58 [INF] Route matched with {action = "Them", controller = "BenhNhan"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Them(Model.BenhNhanModel) on controller API.Controllers.BenhNhanController (PHongkhamDB).
+2026-10-15 10:13:29 [INF] User profile is available. Using 'C:\Users\DO NAM THANH\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-10-15 10:13:30 [INF] Request starting HTTP/2 GET https://localhost:44392/swagger/index.html - null null
+2026-10-15 10:13:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-10-15 10:13:30 [INF] Hosting environment: Development
+2026-10-15 10:13:30 [INF] Content root path: G:\0_Năm3\hướng dịch vụ\PHongkhamDB
+2026-10-15 10:13:30 [INF] Request starting HTTP/2 GET https://localhost:44392/_framework/aspnetcore-browser-refresh.js - null null
+2026-10-15 10:13:30 [INF] Request starting HTTP/2 GET https://localhost:44392/_vs/browserLink - null null
+2026-10-15 10:13:30 [INF] Request finished HTTP/2 GET https://localhost:44392/swagger/index.html - 200 null text/html;charset=utf-8 172.2722ms
+2026-10-15 10:13:30 [INF] Request finished HTTP/2 GET https://localhost:44392/_framework/aspnetcore-browser-refresh.js - 200 16507 application/javascript; charset=utf-8 13.992ms
+2026-10-15 10:13:30 [INF] Request finished HTTP/2 GET https://localhost:44392/_vs/browserLink - 200 null text/javascript; charset=UTF-8 43.7158ms
+2026-10-15 10:13:30 [INF] Request starting HTTP/2 GET https://localhost:44392/swagger/v1/swagger.json - null null
+2026-10-15 10:13:30 [INF] Request finished HTTP/2 GET https://localhost:44392/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 14.7881ms
+2026-10-15 10:26:18 [INF] Request starting HTTP/2 POST https://localhost:44392/api/BenhNhan/them - application/json 256
+2026-10-15 10:26:18 [INF] CORS policy execution successful.
+2026-10-15 10:26:18 [INF] Executing endpoint 'API.Controllers.BenhNhanController.Them (PHongkhamDB)'
+2026-10-15 10:26:18 [INF] Route matched with {action = "Them", controller = "BenhNhan"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Them(Model.BenhNhanModel) on controller API.Controllers.BenhNhanController (PHongkhamDB).
+2026-10-15 10:29:08 [INF] User profile is available. Using 'C:\Users\DO NAM THANH\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-10-15 10:29:08 [INF] Request starting HTTP/2 GET https://localhost:44392/swagger/index.html - null null
+2026-10-15 10:29:08 [INF] Application started. Press Ctrl+C to shut down.
+2026-10-15 10:29:08 [INF] Hosting environment: Development
+2026-10-15 10:29:08 [INF] Content root path: G:\0_Năm3\hướng dịch vụ\PHongkhamDB
+2026-10-15 10:29:08 [INF] Request starting HTTP/2 GET https://localhost:44392/_framework/aspnetcore-browser-refresh.js - null null
+2026-10-15 10:29:08 [INF] Request finished HTTP/2 GET https://localhost:44392/swagger/index.html - 200 null text/html;charset=utf-8 155.0629ms
+2026-10-15 10:29:08 [INF] Request starting HTTP/2 GET https://localhost:44392/_vs/browserLink - null null
+2026-10-15 10:29:08 [INF] Request finished HTTP/2 GET https://localhost:44392/_framework/aspnetcore-browser-refresh.js - 200 16507 application/javascript; charset=utf-8 8.6078ms
+2026-10-15 10:29:09 [INF] Request finished HTTP/2 GET https://localhost:44392/_vs/browserLink - 200 null text/javascript; charset=UTF-8 43.1089ms
+2026-10-15 10:29:09 [INF] Request starting HTTP/2 GET https://localhost:44392/swagger/v1/swagger.json - null null
+2026-10-15 10:29:09 [INF] Request finished HTTP/2 GET https://localhost:44392/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 25.3496ms
+2026-10-15 10:29:16 [INF] Request starting HTTP/2 GET https://localhost:44392/api/NguoiDung/danh-sach - null null
+2026-10-15 10:29:16 [INF] Executing endpoint 'API.Controllers.NguoiDungController.LayDanhSach (PHongkhamDB)'
+2026-10-15 10:29:16 [INF] Route matched with {action = "LayDanhSach", controller = "NguoiDung"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult LayDanhSach() on controller API.Controllers.NguoiDungController (PHongkhamDB).
+2026-10-15 10:30:09 [INF] User profile is available. Using 'C:\Users\DO NAM THANH\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-10-15 10:30:09 [INF] Request starting HTTP/2 GET https://localhost:44392/swagger/index.html - null null
+2026-10-15 10:30:09 [INF] Application started. Press Ctrl+C to shut down.
+2026-10-15 10:30:09 [INF] Hosting environment: Development
+2026-10-15 10:30:09 [INF] Content root path: G:\0_Năm3\hướng dịch vụ\PHongkhamDB
+2026-10-15 10:30:09 [INF] Request starting HTTP/2 GET https://localhost:44392/_framework/aspnetcore-browser-refresh.js - null null
+2026-10-15 10:30:09 [INF] Request finished HTTP/2 GET https://localhost:44392/swagger/index.html - 200 null text/html;charset=utf-8 175.7753ms
+2026-10-15 10:30:09 [INF] Request finished HTTP/2 GET https://localhost:44392/_framework/aspnetcore-browser-refresh.js - 200 16507 application/javascript; charset=utf-8 4.4206ms
+2026-10-15 10:30:09 [INF] Request starting HTTP/2 GET https://localhost:44392/_vs/browserLink - null null
+2026-10-15 10:30:09 [INF] Request finished HTTP/2 GET https://localhost:44392/_vs/browserLink - 200 null text/javascript; charset=UTF-8 34.6177ms
+2026-10-15 10:30:09 [INF] Request starting HTTP/2 GET https://localhost:44392/swagger/v1/swagger.json - null null
+2026-10-15 10:30:09 [INF] Request finished HTTP/2 GET https://localhost:44392/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 12.7047ms
+2026-10-15 10:30:17 [INF] Request starting HTTP/2 GET https://localhost:44392/api/NguoiDung/danh-sach - null null
+2026-10-15 10:30:17 [INF] Executing endpoint 'API.Controllers.NguoiDungController.LayDanhSach (PHongkhamDB)'
+2026-10-15 10:30:17 [INF] Route matched with {action = "LayDanhSach", controller = "NguoiDung"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult LayDanhSach() on controller API.Controllers.NguoiDungController (PHongkhamDB).
+2026-10-15 10:30:18 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[Model.NguoiDungModel, PHongkhamDB, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-10-15 10:30:18 [INF] Executed action API.Controllers.NguoiDungController.LayDanhSach (PHongkhamDB) in 340.3796ms
+2026-10-15 10:30:18 [INF] Executed endpoint 'API.Controllers.NguoiDungController.LayDanhSach (PHongkhamDB)'
+2026-10-15 10:30:18 [INF] Request finished HTTP/2 GET https://localhost:44392/api/NguoiDung/danh-sach - 200 null application/json; charset=utf-8 469.0147ms
+2026-10-15 10:35:38 [INF] Request starting HTTP/2 POST https://localhost:44392/api/NguoiDung/ghi-nhat-ky - application/json 133
+2026-10-15 10:35:38 [INF] CORS policy execution successful.
+2026-10-15 10:35:38 [INF] Executing endpoint 'API.Controllers.NguoiDungController.GhiNhatKy (PHongkhamDB)'
+2026-10-15 10:35:38 [INF] Route matched with {action = "GhiNhatKy", controller = "NguoiDung"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult GhiNhatKy(Model.NhatKyModel) on controller API.Controllers.NguoiDungController (PHongkhamDB).
+2026-10-15 10:35:38 [INF] Executing OkObjectResult, writing value of type 'System.Boolean'.
+2026-10-15 10:35:38 [INF] Executed action API.Controllers.NguoiDungController.GhiNhatKy (PHongkhamDB) in 76.2874ms
+2026-10-15 10:35:38 [INF] Executed endpoint 'API.Controllers.NguoiDungController.GhiNhatKy (PHongkhamDB)'
+2026-10-15 10:35:38 [INF] Request finished HTTP/2 POST https://localhost:44392/api/NguoiDung/ghi-nhat-ky - 200 null application/json; charset=utf-8 135.3928ms
+2026-10-15 10:37:12 [INF] Request starting HTTP/2 POST https://localhost:44392/api/NguoiDung/ghi-nhat-ky - Content-Type 0
+2026-10-15 10:37:12 [INF] Executing endpoint 'API.Controllers.NguoiDungController.GhiNhatKy (PHongkhamDB)'
+2026-10-15 10:37:12 [INF] Route matched with {action = "GhiNhatKy", controller = "NguoiDung"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult GhiNhatKy(Model.NhatKyModel) on controller API.Controllers.NguoiDungController (PHongkhamDB).
+2026-10-15 10:37:12 [INF] Executing ObjectResult, writing value of type 'Microsoft.AspNetCore.Mvc.ProblemDetails'.
+2026-10-15 10:37:12 [INF] Executed action API.Controllers.NguoiDungController.GhiNhatKy (PHongkhamDB) in 63.7355ms
+2026-10-15 10:37:12 [INF] Executed endpoint 'API.Controllers.NguoiDungController.GhiNhatKy (PHongkhamDB)'
+2026-10-15 10:37:12 [INF] Request finished HTTP/2 POST https://localhost:44392/api/NguoiDung/ghi-nhat-ky - 415 null application/problem+json; charset=utf-8 82.5771ms
+2026-10-15 10:37:44 [INF] Request starting HTTP/2 GET https://localhost:44392/api/NguoiDung/ghi-nhat-ky - null null
+2026-10-15 10:37:44 [INF] Executing endpoint '405 HTTP Method Not Supported'
+2026-10-15 10:37:44 [INF] Executed endpoint '405 HTTP Method Not Supported'
+2026-10-15 10:37:44 [INF] Request finished HTTP/2 GET https://localhost:44392/api/NguoiDung/ghi-nhat-ky - 405 null null 40.3613ms
+2026-10-15 10:37:54 [INF] Request starting HTTP/2 GET https://localhost:44392/api/NguoiDung/ghi-nhat-ky - text/plain 139
+2026-10-15 10:37:54 [INF] Executing endpoint '405 HTTP Method Not Supported'
+2026-10-15 10:37:54 [INF] Executed endpoint '405 HTTP Method Not Supported'
+2026-10-15 10:37:54 [INF] Request finished HTTP/2 GET https://localhost:44392/api/NguoiDung/ghi-nhat-ky - 405 null null 1.7811ms
+2026-10-15 10:38:44 [INF] Request starting HTTP/2 POST https://localhost:44392/api/NguoiDung/ghi-nhat-ky - text/plain 139
+2026-10-15 10:38:44 [INF] Executing endpoint 'API.Controllers.NguoiDungController.GhiNhatKy (PHongkhamDB)'
+2026-10-15 10:38:44 [INF] Route matched with {action = "GhiNhatKy", controller = "NguoiDung"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult GhiNhatKy(Model.NhatKyModel) on controller API.Controllers.NguoiDungController (PHongkhamDB).
+2026-10-15 10:38:44 [INF] Executing ObjectResult, writing value of type 'Microsoft.AspNetCore.Mvc.ProblemDetails'.
+2026-10-15 10:38:44 [INF] Executed action API.Controllers.NguoiDungController.GhiNhatKy (PHongkhamDB) in 3.903ms
+2026-10-15 10:38:44 [INF] Executed endpoint 'API.Controllers.NguoiDungController.GhiNhatKy (PHongkhamDB)'
+2026-10-15 10:38:44 [INF] Request finished HTTP/2 POST https://localhost:44392/api/NguoiDung/ghi-nhat-ky - 415 null application/problem+json; charset=utf-8 13.0423ms
+2026-10-15 10:39:36 [INF] Request starting HTTP/2 POST https://localhost:44392/api/NguoiDung/ghi-nhat-ky - application/json 139
+2026-10-15 10:39:36 [INF] Executing endpoint 'API.Controllers.NguoiDungController.GhiNhatKy (PHongkhamDB)'
+2026-10-15 10:39:36 [INF] Route matched with {action = "GhiNhatKy", controller = "NguoiDung"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult GhiNhatKy(Model.NhatKyModel) on controller API.Controllers.NguoiDungController (PHongkhamDB).
+2026-10-15 10:39:36 [INF] Executing OkObjectResult, writing value of type 'System.Boolean'.
+2026-10-15 10:39:36 [INF] Executed action API.Controllers.NguoiDungController.GhiNhatKy (PHongkhamDB) in 14.2285ms
+2026-10-15 10:39:36 [INF] Executed endpoint 'API.Controllers.NguoiDungController.GhiNhatKy (PHongkhamDB)'
+2026-10-15 10:39:36 [INF] Request finished HTTP/2 POST https://localhost:44392/api/NguoiDung/ghi-nhat-ky - 200 null application/json; charset=utf-8 16.596ms
+2026-10-15 10:39:47 [INF] Request starting HTTP/2 POST https://localhost:44392/api/NguoiDung/ghi-nhat-ky - application/json 139
+2026-10-15 10:39:47 [INF] Executing endpoint 'API.Controllers.NguoiDungController.GhiNhatKy (PHongkhamDB)'
+2026-10-15 10:39:47 [INF] Route matched with {action = "GhiNhatKy", controller = "NguoiDung"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult GhiNhatKy(Model.NhatKyModel) on controller API.Controllers.NguoiDungController (PHongkhamDB).
+2026-10-15 10:39:47 [INF] Executing OkObjectResult, writing value of type 'System.Boolean'.
+2026-10-15 10:39:47 [INF] Executed action API.Controllers.NguoiDungController.GhiNhatKy (PHongkhamDB) in 5.2986ms
+2026-10-15 10:39:47 [INF] Executed endpoint 'API.Controllers.NguoiDungController.GhiNhatKy (PHongkhamDB)'
+2026-10-15 10:39:47 [INF] Request finished HTTP/2 POST https://localhost:44392/api/NguoiDung/ghi-nhat-ky - 200 null application/json; charset=utf-8 7.5323ms
+2026-10-15 10:44:28 [INF] Request starting HTTP/2 POST https://localhost:44392/api/NguoiDung/them - application/json 234
+2026-10-15 10:44:28 [INF] CORS policy execution successful.
+2026-10-15 10:44:28 [INF] Executing endpoint 'API.Controllers.NguoiDungController.Them (PHongkhamDB)'
+2026-10-15 10:44:28 [INF] Route matched with {action = "Them", controller = "NguoiDung"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Them(Model.NguoiDungModel) on controller API.Controllers.NguoiDungController (PHongkhamDB).
+2026-10-15 10:52:51 [INF] Executed action API.Controllers.NguoiDungController.Them (PHongkhamDB) in 503683.7495ms
+2026-10-15 10:52:51 [INF] Executed endpoint 'API.Controllers.NguoiDungController.Them (PHongkhamDB)'
+2026-10-15 10:52:51 [ERR] An unhandled exception has occurred while executing the request.
+System.Exception: Could not find stored procedure 'sp_nguoi_dung_them'.
+   at DAL.NguoiDungRepository.Them(NguoiDungModel model) in G:\0_Năm3\hướng dịch vụ\PHongkhamDB\DAL\NguoiDungRepository.cs:line 86
+   at BLL.NguoiDungBusiness.Them(NguoiDungModel model) in G:\0_Năm3\hướng dịch vụ\PHongkhamDB\BLL\NguoiDungBusiness.cs:line 61
+   at API.Controllers.NguoiDungController.Them(NguoiDungModel model) in G:\0_Năm3\hướng dịch vụ\PHongkhamDB\Controller\NguoiDungController.cs:line 43
+   at lambda_method7(Closure, Object, Object[])
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.SyncActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeActionMethodAsync()
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeNextActionFilterAsync()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeInnerFilterAsync()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Routing.EndpointMiddleware.<Invoke>g__AwaitRequestTask|7_0(Endpoint endpoint, Task requestTask, ILogger logger)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Swashbuckle.AspNetCore.SwaggerUI.SwaggerUIMiddleware.Invoke(HttpContext httpContext)
+   at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)
+   at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)
+2026-10-15 10:52:51 [INF] Request finished HTTP/2 POST https://localhost:44392/api/NguoiDung/them - 500 null text/plain; charset=utf-8 503748.6926ms
+2026-10-15 10:52:54 [INF] Request starting HTTP/2 POST https://localhost:44392/api/NguoiDung/them - application/json 234
+2026-10-15 10:52:54 [INF] CORS policy execution successful.
+2026-10-15 10:52:54 [INF] Executing endpoint 'API.Controllers.NguoiDungController.Them (PHongkhamDB)'
+2026-10-15 10:52:54 [INF] Route matched with {action = "Them", controller = "NguoiDung"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Them(Model.NguoiDungModel) on controller API.Controllers.NguoiDungController (PHongkhamDB).
+2026-10-15 10:52:54 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType0`1[[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-10-15 10:52:54 [INF] Executed action API.Controllers.NguoiDungController.Them (PHongkhamDB) in 51.2711ms
+2026-10-15 10:52:54 [INF] Executed endpoint 'API.Controllers.NguoiDungController.Them (PHongkhamDB)'
+2026-10-15 10:52:54 [INF] Request finished HTTP/2 POST https://localhost:44392/api/NguoiDung/them - 200 null application/json; charset=utf-8 52.8742ms
+2026-10-15 10:52:56 [INF] Request starting HTTP/2 POST https://localhost:44392/api/NguoiDung/them - application/json 234
+2026-10-15 10:52:56 [INF] CORS policy execution successful.
+2026-10-15 10:52:56 [INF] Executing endpoint 'API.Controllers.NguoiDungController.Them (PHongkhamDB)'
+2026-10-15 10:52:56 [INF] Route matched with {action = "Them", controller = "NguoiDung"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Them(Model.NguoiDungModel) on controller API.Controllers.NguoiDungController (PHongkhamDB).
+2026-10-15 10:55:27 [INF] Executed action API.Controllers.NguoiDungController.Them (PHongkhamDB) in 151436.4554ms
+2026-10-15 10:55:27 [INF] Executed endpoint 'API.Controllers.NguoiDungController.Them (PHongkhamDB)'
+2026-10-15 10:55:27 [ERR] An unhandled exception has occurred while executing the request.
+System.Exception: Violation of UNIQUE KEY constraint 'UQ__nguoi_du__ABA0D027D28C5EBA'. Cannot insert duplicate key in object 'dbo.nguoi_dung'. The duplicate key value is (101010).
+The statement has been terminated.
+   at DAL.NguoiDungRepository.Them(NguoiDungModel model) in G:\0_Năm3\hướng dịch vụ\PHongkhamDB\DAL\NguoiDungRepository.cs:line 86
+   at BLL.NguoiDungBusiness.Them(NguoiDungModel model) in G:\0_Năm3\hướng dịch vụ\PHongkhamDB\BLL\NguoiDungBusiness.cs:line 61
+   at API.Controllers.NguoiDungController.Them(NguoiDungModel model) in G:\0_Năm3\hướng dịch vụ\PHongkhamDB\Controller\NguoiDungController.cs:line 43
+   at lambda_method7(Closure, Object, Object[])
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.SyncActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeActionMethodAsync()
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeNextActionFilterAsync()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeInnerFilterAsync()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Routing.EndpointMiddleware.<Invoke>g__AwaitRequestTask|7_0(Endpoint endpoint, Task requestTask, ILogger logger)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Swashbuckle.AspNetCore.SwaggerUI.SwaggerUIMiddleware.Invoke(HttpContext httpContext)
+   at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)
+   at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)
+2026-10-15 10:55:27 [INF] Request finished HTTP/2 POST https://localhost:44392/api/NguoiDung/them - 500 null text/plain; charset=utf-8 151442.8748ms
+2026-10-15 10:55:29 [INF] Request starting HTTP/2 POST https://localhost:44392/api/NguoiDung/them - application/json 192
+2026-10-15 10:55:29 [INF] CORS policy execution successful.
+2026-10-15 10:55:29 [INF] Executing endpoint 'API.Controllers.NguoiDungController.Them (PHongkhamDB)'
+2026-10-15 10:55:29 [INF] Route matched with {action = "Them", controller = "NguoiDung"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Them(Model.NguoiDungModel) on controller API.Controllers.NguoiDungController (PHongkhamDB).
+2026-10-15 10:55:29 [INF] Executing BadRequestObjectResult, writing value of type 'Microsoft.AspNetCore.Mvc.ValidationProblemDetails'.
+2026-10-15 10:55:29 [INF] Executed action API.Controllers.NguoiDungController.Them (PHongkhamDB) in 22.2002ms
+2026-10-15 10:55:29 [INF] Executed endpoint 'API.Controllers.NguoiDungController.Them (PHongkhamDB)'
+2026-10-15 10:55:29 [INF] Request finished HTTP/2 POST https://localhost:44392/api/NguoiDung/them - 400 null application/problem+json; charset=utf-8 23.5855ms
+2026-10-15 10:55:30 [INF] Request starting HTTP/2 POST https://localhost:44392/api/NguoiDung/them - application/json 192
+2026-10-15 10:55:30 [INF] CORS policy execution successful.
+2026-10-15 10:55:30 [INF] Executing endpoint 'API.Controllers.NguoiDungController.Them (PHongkhamDB)'
+2026-10-15 10:55:30 [INF] Route matched with {action = "Them", controller = "NguoiDung"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Them(Model.NguoiDungModel) on controller API.Controllers.NguoiDungController (PHongkhamDB).
+2026-10-15 10:55:30 [INF] Executing BadRequestObjectResult, writing value of type 'Microsoft.AspNetCore.Mvc.ValidationProblemDetails'.
+2026-10-15 10:55:30 [INF] Executed action API.Controllers.NguoiDungController.Them (PHongkhamDB) in 4.6359ms
+2026-10-15 10:55:30 [INF] Executed endpoint 'API.Controllers.NguoiDungController.Them (PHongkhamDB)'
+2026-10-15 10:55:30 [INF] Request finished HTTP/2 POST https://localhost:44392/api/NguoiDung/them - 400 null application/problem+json; charset=utf-8 7.1624ms
+2026-10-15 10:55:31 [INF] Request starting HTTP/2 POST https://localhost:44392/api/NguoiDung/them - application/json 192
+2026-10-15 10:55:31 [INF] CORS policy execution successful.
+2026-10-15 10:55:31 [INF] Executing endpoint 'API.Controllers.NguoiDungController.Them (PHongkhamDB)'
+2026-10-15 10:55:31 [INF] Route matched with {action = "Them", controller = "NguoiDung"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Them(Model.NguoiDungModel) on controller API.Controllers.NguoiDungController (PHongkhamDB).
+2026-10-15 10:55:31 [INF] Executing BadRequestObjectResult, writing value of type 'Microsoft.AspNetCore.Mvc.ValidationProblemDetails'.
+2026-10-15 10:55:31 [INF] Executed action API.Controllers.NguoiDungController.Them (PHongkhamDB) in 2.9328ms
+2026-10-15 10:55:31 [INF] Executed endpoint 'API.Controllers.NguoiDungController.Them (PHongkhamDB)'
+2026-10-15 10:55:31 [INF] Request finished HTTP/2 POST https://localhost:44392/api/NguoiDung/them - 400 null application/problem+json; charset=utf-8 4.3048ms
+2026-10-15 10:58:16 [INF] Request starting HTTP/2 POST https://localhost:44392/api/NguoiDung/them - application/json 191
+2026-10-15 10:58:16 [INF] CORS policy execution successful.
+2026-10-15 10:58:16 [INF] Executing endpoint 'API.Controllers.NguoiDungController.Them (PHongkhamDB)'
+2026-10-15 10:58:16 [INF] Route matched with {action = "Them", controller = "NguoiDung"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Them(Model.NguoiDungModel) on controller API.Controllers.NguoiDungController (PHongkhamDB).
+2026-10-15 10:58:16 [INF] Executing BadRequestObjectResult, writing value of type 'Microsoft.AspNetCore.Mvc.ValidationProblemDetails'.
+2026-10-15 10:58:16 [INF] Executed action API.Controllers.NguoiDungController.Them (PHongkhamDB) in 1.176ms
+2026-10-15 10:58:16 [INF] Executed endpoint 'API.Controllers.NguoiDungController.Them (PHongkhamDB)'
+2026-10-15 10:58:16 [INF] Request finished HTTP/2 POST https://localhost:44392/api/NguoiDung/them - 400 null application/problem+json; charset=utf-8 2.599ms
+2026-10-15 10:58:21 [INF] Request starting HTTP/2 POST https://localhost:44392/api/NguoiDung/them - application/json 191
+2026-10-15 10:58:21 [INF] CORS policy execution successful.
+2026-10-15 10:58:21 [INF] Executing endpoint 'API.Controllers.NguoiDungController.Them (PHongkhamDB)'
+2026-10-15 10:58:21 [INF] Route matched with {action = "Them", controller = "NguoiDung"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Them(Model.NguoiDungModel) on controller API.Controllers.NguoiDungController (PHongkhamDB).
+2026-10-15 10:58:21 [INF] Executing BadRequestObjectResult, writing value of type 'Microsoft.AspNetCore.Mvc.ValidationProblemDetails'.
+2026-10-15 10:58:21 [INF] Executed action API.Controllers.NguoiDungController.Them (PHongkhamDB) in 8.8721ms
+2026-10-15 10:58:21 [INF] Executed endpoint 'API.Controllers.NguoiDungController.Them (PHongkhamDB)'
+2026-10-15 10:58:21 [INF] Request finished HTTP/2 POST https://localhost:44392/api/NguoiDung/them - 400 null application/problem+json; charset=utf-8 10.915ms
+2026-10-15 10:58:27 [INF] Request starting HTTP/2 POST https://localhost:44392/api/NguoiDung/them - application/json 193
+2026-10-15 10:58:27 [INF] CORS policy execution successful.
+2026-10-15 10:58:27 [INF] Executing endpoint 'API.Controllers.NguoiDungController.Them (PHongkhamDB)'
+2026-10-15 10:58:27 [INF] Route matched with {action = "Them", controller = "NguoiDung"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Them(Model.NguoiDungModel) on controller API.Controllers.NguoiDungController (PHongkhamDB).
+2026-10-15 10:58:27 [INF] Executing BadRequestObjectResult, writing value of type 'Microsoft.AspNetCore.Mvc.ValidationProblemDetails'.
+2026-10-15 10:58:27 [INF] Executed action API.Controllers.NguoiDungController.Them (PHongkhamDB) in 2.7728ms
+2026-10-15 10:58:27 [INF] Executed endpoint 'API.Controllers.NguoiDungController.Them (PHongkhamDB)'
+2026-10-15 10:58:27 [INF] Request finished HTTP/2 POST https://localhost:44392/api/NguoiDung/them - 400 null application/problem+json; charset=utf-8 3.8671ms
+2026-10-15 10:58:33 [INF] Request starting HTTP/2 POST https://localhost:44392/api/NguoiDung/them - application/json 192
+2026-10-15 10:58:33 [INF] CORS policy execution successful.
+2026-10-15 10:58:33 [INF] Executing endpoint 'API.Controllers.NguoiDungController.Them (PHongkhamDB)'
+2026-10-15 10:58:33 [INF] Route matched with {action = "Them", controller = "NguoiDung"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Them(Model.NguoiDungModel) on controller API.Controllers.NguoiDungController (PHongkhamDB).
+2026-10-15 10:58:33 [INF] Executing BadRequestObjectResult, writing value of type 'Microsoft.AspNetCore.Mvc.ValidationProblemDetails'.
+2026-10-15 10:58:33 [INF] Executed action API.Controllers.NguoiDungController.Them (PHongkhamDB) in 4.093ms
+2026-10-15 10:58:33 [INF] Executed endpoint 'API.Controllers.NguoiDungController.Them (PHongkhamDB)'
+2026-10-15 10:58:33 [INF] Request finished HTTP/2 POST https://localhost:44392/api/NguoiDung/them - 400 null application/problem+json; charset=utf-8 5.795ms
+2026-10-15 10:59:08 [INF] Request starting HTTP/2 POST https://localhost:44392/api/NguoiDung/them - application/json 191
+2026-10-15 10:59:08 [INF] CORS policy execution successful.
+2026-10-15 10:59:08 [INF] Executing endpoint 'API.Controllers.NguoiDungController.Them (PHongkhamDB)'
+2026-10-15 10:59:08 [INF] Route matched with {action = "Them", controller = "NguoiDung"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Them(Model.NguoiDungModel) on controller API.Controllers.NguoiDungController (PHongkhamDB).
+2026-10-15 10:59:08 [INF] Executing BadRequestObjectResult, writing value of type 'Microsoft.AspNetCore.Mvc.ValidationProblemDetails'.
+2026-10-15 10:59:08 [INF] Executed action API.Controllers.NguoiDungController.Them (PHongkhamDB) in 3.4827ms
+2026-10-15 10:59:08 [INF] Executed endpoint 'API.Controllers.NguoiDungController.Them (PHongkhamDB)'
+2026-10-15 10:59:08 [INF] Request finished HTTP/2 POST https://localhost:44392/api/NguoiDung/them - 400 null application/problem+json; charset=utf-8 6.3216ms
+2026-10-15 10:59:43 [INF] Request starting HTTP/2 POST https://localhost:44392/api/NguoiDung/them - application/json 209
+2026-10-15 10:59:43 [INF] CORS policy execution successful.
+2026-10-15 10:59:43 [INF] Executing endpoint 'API.Controllers.NguoiDungController.Them (PHongkhamDB)'
+2026-10-15 10:59:43 [INF] Route matched with {action = "Them", controller = "NguoiDung"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Them(Model.NguoiDungModel) on controller API.Controllers.NguoiDungController (PHongkhamDB).
+2026-10-15 10:59:43 [INF] Executing BadRequestObjectResult, writing value of type 'Microsoft.AspNetCore.Mvc.ValidationProblemDetails'.
+2026-10-15 10:59:43 [INF] Executed action API.Controllers.NguoiDungController.Them (PHongkhamDB) in 4.3062ms
+2026-10-15 10:59:43 [INF] Executed endpoint 'API.Controllers.NguoiDungController.Them (PHongkhamDB)'
+2026-10-15 10:59:43 [INF] Request finished HTTP/2 POST https://localhost:44392/api/NguoiDung/them - 400 null application/problem+json; charset=utf-8 5.7281ms
+2026-10-15 10:59:44 [INF] Request starting HTTP/2 POST https://localhost:44392/api/NguoiDung/them - application/json 209
+2026-10-15 10:59:44 [INF] CORS policy execution successful.
+2026-10-15 10:59:44 [INF] Executing endpoint 'API.Controllers.NguoiDungController.Them (PHongkhamDB)'
+2026-10-15 10:59:44 [INF] Route matched with {action = "Them", controller = "NguoiDung"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Them(Model.NguoiDungModel) on controller API.Controllers.NguoiDungController (PHongkhamDB).
+2026-10-15 10:59:44 [INF] Executing BadRequestObjectResult, writing value of type 'Microsoft.AspNetCore.Mvc.ValidationProblemDetails'.
+2026-10-15 10:59:44 [INF] Executed action API.Controllers.NguoiDungController.Them (PHongkhamDB) in 10.3789ms
+2026-10-15 10:59:44 [INF] Executed endpoint 'API.Controllers.NguoiDungController.Them (PHongkhamDB)'
+2026-10-15 10:59:44 [INF] Request finished HTTP/2 POST https://localhost:44392/api/NguoiDung/them - 400 null application/problem+json; charset=utf-8 12.743ms
+2026-10-15 11:00:10 [INF] Request starting HTTP/2 POST https://localhost:44392/api/NguoiDung/them - application/json 211
+2026-10-15 11:00:10 [INF] CORS policy execution successful.
+2026-10-15 11:00:10 [INF] Executing endpoint 'API.Controllers.NguoiDungController.Them (PHongkhamDB)'
+2026-10-15 11:00:10 [INF] Route matched with {action = "Them", controller = "NguoiDung"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Them(Model.NguoiDungModel) on controller API.Controllers.NguoiDungController (PHongkhamDB).
+2026-10-15 11:00:10 [INF] Executing BadRequestObjectResult, writing value of type 'Microsoft.AspNetCore.Mvc.ValidationProblemDetails'.
+2026-10-15 11:00:10 [INF] Executed action API.Controllers.NguoiDungController.Them (PHongkhamDB) in 2.1765ms
+2026-10-15 11:00:10 [INF] Executed endpoint 'API.Controllers.NguoiDungController.Them (PHongkhamDB)'
+2026-10-15 11:00:10 [INF] Request finished HTTP/2 POST https://localhost:44392/api/NguoiDung/them - 400 null application/problem+json; charset=utf-8 3.5891ms
+2026-10-15 11:01:38 [INF] Request starting HTTP/2 POST https://localhost:44392/api/NguoiDung/them - application/json 189
+2026-10-15 11:01:38 [INF] CORS policy execution successful.
+2026-10-15 11:01:38 [INF] Executing endpoint 'API.Controllers.NguoiDungController.Them (PHongkhamDB)'
+2026-10-15 11:01:38 [INF] Route matched with {action = "Them", controller = "NguoiDung"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Them(Model.NguoiDungModel) on controller API.Controllers.NguoiDungController (PHongkhamDB).
+2026-10-15 11:01:48 [INF] User profile is available. Using 'C:\Users\DO NAM THANH\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-10-15 11:01:48 [INF] Request starting HTTP/2 GET https://localhost:44392/swagger/index.html - null null
+2026-10-15 11:01:48 [INF] Application started. Press Ctrl+C to shut down.
+2026-10-15 11:01:48 [INF] Hosting environment: Development
+2026-10-15 11:01:48 [INF] Content root path: G:\0_Năm3\hướng dịch vụ\PHongkhamDB
+2026-10-15 11:01:48 [INF] Request starting HTTP/2 GET https://localhost:44392/_framework/aspnetcore-browser-refresh.js - null null
+2026-10-15 11:01:48 [INF] Request finished HTTP/2 GET https://localhost:44392/swagger/index.html - 200 null text/html;charset=utf-8 166.3206ms
+2026-10-15 11:01:48 [INF] Request starting HTTP/2 GET https://localhost:44392/_vs/browserLink - null null
+2026-10-15 11:01:48 [INF] Request finished HTTP/2 GET https://localhost:44392/_framework/aspnetcore-browser-refresh.js - 200 16507 application/javascript; charset=utf-8 11.2313ms
+2026-10-15 11:01:48 [INF] Request finished HTTP/2 GET https://localhost:44392/_vs/browserLink - 200 null text/javascript; charset=UTF-8 42.6312ms
+2026-10-15 11:01:48 [INF] Request starting HTTP/2 GET https://localhost:44392/swagger/v1/swagger.json - null null
+2026-10-15 11:01:48 [INF] Request finished HTTP/2 GET https://localhost:44392/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 10.1623ms
+2026-10-15 11:02:40 [INF] Request starting HTTP/2 POST https://localhost:44392/api/NguoiDung/them - application/json 232
+2026-10-15 11:02:40 [INF] CORS policy execution successful.
+2026-10-15 11:02:40 [INF] Executing endpoint 'API.Controllers.NguoiDungController.Them (PHongkhamDB)'
+2026-10-15 11:02:40 [INF] Route matched with {action = "Them", controller = "NguoiDung"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Them(Model.NguoiDungModel) on controller API.Controllers.NguoiDungController (PHongkhamDB).
+2026-10-15 11:02:41 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType0`1[[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-10-15 11:02:41 [INF] Executed action API.Controllers.NguoiDungController.Them (PHongkhamDB) in 406.2931ms
+2026-10-15 11:02:41 [INF] Executed endpoint 'API.Controllers.NguoiDungController.Them (PHongkhamDB)'
+2026-10-15 11:02:41 [INF] Request finished HTTP/2 POST https://localhost:44392/api/NguoiDung/them - 200 null application/json; charset=utf-8 594.064ms
+2026-10-15 11:03:48 [INF] Request starting HTTP/2 POST https://localhost:44392/api/BenhNhan/them - application/json 240
+2026-10-15 11:03:48 [INF] CORS policy execution successful.
+2026-10-15 11:03:48 [INF] Executing endpoint 'API.Controllers.BenhNhanController.Them (PHongkhamDB)'
+2026-10-15 11:03:48 [INF] Route matched with {action = "Them", controller = "BenhNhan"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Them(Model.BenhNhanModel) on controller API.Controllers.BenhNhanController (PHongkhamDB).
+2026-10-15 11:03:57 [INF] Executed action API.Controllers.BenhNhanController.Them (PHongkhamDB) in 8943.7908ms
+2026-10-15 11:03:57 [INF] Executed endpoint 'API.Controllers.BenhNhanController.Them (PHongkhamDB)'
+2026-10-15 11:03:57 [ERR] An unhandled exception has occurred while executing the request.
+System.Exception: The INSERT statement conflicted with the FOREIGN KEY constraint "FK__benh_nhan__ma_ng__3B75D760". The conflict occurred in database "QuanLyPhongKham", table "dbo.nguoi_dung", column 'ma_nguoi_dung'.
+The statement has been terminated.
+   at DAL.BenhNhanRepository.Them(BenhNhanModel model) in G:\0_Năm3\hướng dịch vụ\PHongkhamDB\DAL\BenhNhanRepository.cs:line 72
+   at BLL.BenhNhanBusiness.Them(BenhNhanModel model) in G:\0_Năm3\hướng dịch vụ\PHongkhamDB\BLL\BenhNhanBusiness.cs:line 28
+   at API.Controllers.BenhNhanController.Them(BenhNhanModel model) in G:\0_Năm3\hướng dịch vụ\PHongkhamDB\Controller\BenhNhanController.cs:line 32
+   at lambda_method5(Closure, Object, Object[])
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.SyncActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeActionMethodAsync()
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeNextActionFilterAsync()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeInnerFilterAsync()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Routing.EndpointMiddleware.<Invoke>g__AwaitRequestTask|7_0(Endpoint endpoint, Task requestTask, ILogger logger)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Swashbuckle.AspNetCore.SwaggerUI.SwaggerUIMiddleware.Invoke(HttpContext httpContext)
+   at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)
+   at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)
+2026-10-15 11:03:57 [INF] Request finished HTTP/2 POST https://localhost:44392/api/BenhNhan/them - 500 null text/plain; charset=utf-8 9014.0902ms
+2026-10-15 11:04:09 [INF] Request starting HTTP/2 POST https://localhost:44392/api/BenhNhan/them - application/json 242
+2026-10-15 11:04:09 [INF] CORS policy execution successful.
+2026-10-15 11:04:09 [INF] Executing endpoint 'API.Controllers.BenhNhanController.Them (PHongkhamDB)'
+2026-10-15 11:04:09 [INF] Route matched with {action = "Them", controller = "BenhNhan"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Them(Model.BenhNhanModel) on controller API.Controllers.BenhNhanController (PHongkhamDB).
+2026-10-15 11:04:09 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType0`1[[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-10-15 11:04:09 [INF] Executed action API.Controllers.BenhNhanController.Them (PHongkhamDB) in 34.901ms
+2026-10-15 11:04:09 [INF] Executed endpoint 'API.Controllers.BenhNhanController.Them (PHongkhamDB)'
+2026-10-15 11:04:09 [INF] Request finished HTTP/2 POST https://localhost:44392/api/BenhNhan/them - 200 null application/json; charset=utf-8 44.9481ms
+2026-10-15 11:04:29 [INF] Request starting HTTP/2 POST https://localhost:44392/api/BenhNhan/them - application/json 217
+2026-10-15 11:04:29 [INF] CORS policy execution successful.
+2026-10-15 11:04:29 [INF] Executing endpoint 'API.Controllers.BenhNhanController.Them (PHongkhamDB)'
+2026-10-15 11:04:29 [INF] Route matched with {action = "Them", controller = "BenhNhan"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Them(Model.BenhNhanModel) on controller API.Controllers.BenhNhanController (PHongkhamDB).
+2026-10-15 11:04:29 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType0`1[[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-10-15 11:04:29 [INF] Executed action API.Controllers.BenhNhanController.Them (PHongkhamDB) in 12.4631ms
+2026-10-15 11:04:29 [INF] Executed endpoint 'API.Controllers.BenhNhanController.Them (PHongkhamDB)'
+2026-10-15 11:04:29 [INF] Request finished HTTP/2 POST https://localhost:44392/api/BenhNhan/them - 200 null application/json; charset=utf-8 53.7743ms
+2026-10-15 11:05:05 [INF] User profile is available. Using 'C:\Users\DO NAM THANH\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-10-15 11:05:05 [INF] Request starting HTTP/2 GET https://localhost:44392/swagger/index.html - null null
+2026-10-15 11:05:05 [INF] Application started. Press Ctrl+C to shut down.
+2026-10-15 11:05:05 [INF] Hosting environment: Development
+2026-10-15 11:05:05 [INF] Content root path: G:\0_Năm3\hướng dịch vụ\PHongkhamDB
+2026-10-15 11:05:05 [INF] Request starting HTTP/2 GET https://localhost:44392/_framework/aspnetcore-browser-refresh.js - null null
+2026-10-15 11:05:05 [INF] Request finished HTTP/2 GET https://localhost:44392/swagger/index.html - 200 null text/html;charset=utf-8 151.7142ms
+2026-10-15 11:05:05 [INF] Request starting HTTP/2 GET https://localhost:44392/_vs/browserLink - null null
+2026-10-15 11:05:05 [INF] Request finished HTTP/2 GET https://localhost:44392/_framework/aspnetcore-browser-refresh.js - 200 16507 application/javascript; charset=utf-8 5.7173ms
+2026-10-15 11:05:05 [INF] Request finished HTTP/2 GET https://localhost:44392/_vs/browserLink - 200 null text/javascript; charset=UTF-8 34.268ms
+2026-10-15 11:05:05 [INF] Request starting HTTP/2 GET https://localhost:44392/swagger/v1/swagger.json - null null
+2026-10-15 11:05:05 [INF] Request finished HTTP/2 GET https://localhost:44392/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 12.3343ms
+2026-10-15 11:07:38 [INF] User profile is available. Using 'C:\Users\DO NAM THANH\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-10-15 11:07:38 [INF] Request starting HTTP/2 GET https://localhost:44392/swagger/index.html - null null
+2026-10-15 11:07:38 [INF] Application started. Press Ctrl+C to shut down.
+2026-10-15 11:07:38 [INF] Hosting environment: Development
+2026-10-15 11:07:38 [INF] Content root path: G:\0_Năm3\hướng dịch vụ\PHongkhamDB
+2026-10-15 11:07:38 [INF] Request finished HTTP/2 GET https://localhost:44392/swagger/index.html - 200 null text/html;charset=utf-8 164.7767ms
+2026-10-15 11:07:38 [INF] Request starting HTTP/2 GET https://localhost:44392/_framework/aspnetcore-browser-refresh.js - null null
+2026-10-15 11:07:38 [INF] Request starting HTTP/2 GET https://localhost:44392/_vs/browserLink - null null
+2026-10-15 11:07:38 [INF] Request finished HTTP/2 GET https://localhost:44392/_framework/aspnetcore-browser-refresh.js - 200 16507 application/javascript; charset=utf-8 9.0277ms
+2026-10-15 11:07:38 [INF] Request finished HTTP/2 GET https://localhost:44392/_vs/browserLink - 200 null text/javascript; charset=UTF-8 32.9791ms
+2026-10-15 11:07:38 [INF] Request starting HTTP/2 GET https://localhost:44392/swagger/v1/swagger.json - null null
+2026-10-15 11:07:38 [INF] Request finished HTTP/2 GET https://localhost:44392/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 10.9394ms
+2026-10-15 11:07:52 [INF] Request starting HTTP/2 GET https://localhost:44392/api/BenhNhan/danh-sach?tuKhoa=Do - null null
+2026-10-15 11:07:53 [INF] Executing endpoint 'API.Controllers.BenhNhanController.LayDanhSach (PHongkhamDB)'
+2026-10-15 11:07:53 [INF] Route matched with {action = "LayDanhSach", controller = "BenhNhan"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult LayDanhSach(System.String) on controller API.Controllers.BenhNhanController (PHongkhamDB).
+2026-10-15 11:07:53 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[Model.BenhNhanModel, PHongkhamDB, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-10-15 11:07:53 [INF] Executed action API.Controllers.BenhNhanController.LayDanhSach (PHongkhamDB) in 654.6441ms
+2026-10-15 11:07:53 [INF] Executed endpoint 'API.Controllers.BenhNhanController.LayDanhSach (PHongkhamDB)'
+2026-10-15 11:07:53 [INF] Request finished HTTP/2 GET https://localhost:44392/api/BenhNhan/danh-sach?tuKhoa=Do - 200 null application/json; charset=utf-8 851.7307ms
+2026-10-15 11:08:15 [INF] Request starting HTTP/2 GET https://localhost:44392/api/BenhNhan/lay-theo-id/1 - null null
+2026-10-15 11:08:15 [INF] Executing endpoint 'API.Controllers.BenhNhanController.LayTheoId (PHongkhamDB)'
+2026-10-15 11:08:15 [INF] Route matched with {action = "LayTheoId", controller = "BenhNhan"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult LayTheoId(Int32) on controller API.Controllers.BenhNhanController (PHongkhamDB).
+2026-10-15 11:08:15 [INF] Executing OkObjectResult, writing value of type 'Model.BenhNhanModel'.
+2026-10-15 11:08:15 [INF] Executed action API.Controllers.BenhNhanController.LayTheoId (PHongkhamDB) in 26.4915ms
+2026-10-15 11:08:15 [INF] Executed endpoint 'API.Controllers.BenhNhanController.LayTheoId (PHongkhamDB)'
+2026-10-15 11:08:15 [INF] Request finished HTTP/2 GET https://localhost:44392/api/BenhNhan/lay-theo-id/1 - 200 null application/json; charset=utf-8 61.8875ms
+2026-10-15 11:08:33 [INF] Request starting HTTP/2 GET https://localhost:44392/api/BenhNhan/danh-sach?tuKhoa=1 - null null
+2026-10-15 11:08:33 [INF] Executing endpoint 'API.Controllers.BenhNhanController.LayDanhSach (PHongkhamDB)'
+2026-10-15 11:08:33 [INF] Route matched with {action = "LayDanhSach", controller = "BenhNhan"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult LayDanhSach(System.String) on controller API.Controllers.BenhNhanController (PHongkhamDB).
+2026-10-15 11:08:33 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[Model.BenhNhanModel, PHongkhamDB, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-10-15 11:08:33 [INF] Executed action API.Controllers.BenhNhanController.LayDanhSach (PHongkhamDB) in 7.4969ms
+2026-10-15 11:08:33 [INF] Executed endpoint 'API.Controllers.BenhNhanController.LayDanhSach (PHongkhamDB)'
+2026-10-15 11:08:33 [INF] Request finished HTTP/2 GET https://localhost:44392/api/BenhNhan/danh-sach?tuKhoa=1 - 200 null application/json; charset=utf-8 17.2109ms
+2026-10-15 11:11:30 [INF] Request starting HTTP/2 PUT https://localhost:44392/api/NguoiDung/sua - application/json 221
+2026-10-15 11:11:30 [INF] CORS policy execution successful.
+2026-10-15 11:11:30 [INF] Executing endpoint 'API.Controllers.NguoiDungController.Sua (PHongkhamDB)'
+2026-10-15 11:11:30 [INF] Route matched with {action = "Sua", controller = "NguoiDung"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Sua(Model.NguoiDungModel) on controller API.Controllers.NguoiDungController (PHongkhamDB).
+2026-10-15 11:11:30 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType0`1[[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-10-15 11:11:30 [INF] Executed action API.Controllers.NguoiDungController.Sua (PHongkhamDB) in 79.5471ms
+2026-10-15 11:11:30 [INF] Executed endpoint 'API.Controllers.NguoiDungController.Sua (PHongkhamDB)'
+2026-10-15 11:11:30 [INF] Request finished HTTP/2 PUT https://localhost:44392/api/NguoiDung/sua - 200 null application/json; charset=utf-8 106.6047ms
+2026-10-15 11:12:35 [INF] Request starting HTTP/2 POST https://localhost:44392/api/NguoiDung/them - application/json 217
+2026-10-15 11:12:35 [INF] CORS policy execution successful.
+2026-10-15 11:12:35 [INF] Executing endpoint 'API.Controllers.NguoiDungController.Them (PHongkhamDB)'
+2026-10-15 11:12:35 [INF] Route matched with {action = "Them", controller = "NguoiDung"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Them(Model.NguoiDungModel) on controller API.Controllers.NguoiDungController (PHongkhamDB).
+2026-10-15 11:12:35 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType0`1[[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-10-15 11:12:35 [INF] Executed action API.Controllers.NguoiDungController.Them (PHongkhamDB) in 16.1501ms
+2026-10-15 11:12:35 [INF] Executed endpoint 'API.Controllers.NguoiDungController.Them (PHongkhamDB)'
+2026-10-15 11:12:35 [INF] Request finished HTTP/2 POST https://localhost:44392/api/NguoiDung/them - 200 null application/json; charset=utf-8 22.9675ms
+2026-10-15 11:12:45 [INF] Request starting HTTP/2 POST https://localhost:44392/api/NguoiDung/them - application/json 216
+2026-10-15 11:12:45 [INF] CORS policy execution successful.
+2026-10-15 11:12:45 [INF] Executing endpoint 'API.Controllers.NguoiDungController.Them (PHongkhamDB)'
+2026-10-15 11:12:45 [INF] Route matched with {action = "Them", controller = "NguoiDung"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Them(Model.NguoiDungModel) on controller API.Controllers.NguoiDungController (PHongkhamDB).
+2026-10-15 11:12:45 [INF] Executing BadRequestObjectResult, writing value of type 'Microsoft.AspNetCore.Mvc.ValidationProblemDetails'.
+2026-10-15 11:12:45 [INF] Executed action API.Controllers.NguoiDungController.Them (PHongkhamDB) in 47.0918ms
+2026-10-15 11:12:45 [INF] Executed endpoint 'API.Controllers.NguoiDungController.Them (PHongkhamDB)'
+2026-10-15 11:12:45 [INF] Request finished HTTP/2 POST https://localhost:44392/api/NguoiDung/them - 400 null application/problem+json; charset=utf-8 53.3822ms
+2026-10-15 11:12:53 [INF] Request starting HTTP/2 POST https://localhost:44392/api/NguoiDung/them - application/json 218
+2026-10-15 11:12:53 [INF] CORS policy execution successful.
+2026-10-15 11:12:53 [INF] Executing endpoint 'API.Controllers.NguoiDungController.Them (PHongkhamDB)'
+2026-10-15 11:12:53 [INF] Route matched with {action = "Them", controller = "NguoiDung"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Them(Model.NguoiDungModel) on controller API.Controllers.NguoiDungController (PHongkhamDB).
+2026-10-15 11:12:57 [INF] Executed action API.Controllers.NguoiDungController.Them (PHongkhamDB) in 4841.9262ms
+2026-10-15 11:12:57 [INF] Executed endpoint 'API.Controllers.NguoiDungController.Them (PHongkhamDB)'
+2026-10-15 11:12:57 [ERR] An unhandled exception has occurred while executing the request.
+System.Exception: Violation of UNIQUE KEY constraint 'UQ__nguoi_du__ABA0D027D28C5EBA'. Cannot insert duplicate key in object 'dbo.nguoi_dung'. The duplicate key value is (sting).
+The statement has been terminated.
+   at DAL.NguoiDungRepository.Them(NguoiDungModel model) in G:\0_Năm3\hướng dịch vụ\PHongkhamDB\DAL\NguoiDungRepository.cs:line 86
+   at BLL.NguoiDungBusiness.Them(NguoiDungModel model) in G:\0_Năm3\hướng dịch vụ\PHongkhamDB\BLL\NguoiDungBusiness.cs:line 61
+   at API.Controllers.NguoiDungController.Them(NguoiDungModel model) in G:\0_Năm3\hướng dịch vụ\PHongkhamDB\Controller\NguoiDungController.cs:line 43
+   at lambda_method9(Closure, Object, Object[])
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.SyncActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeActionMethodAsync()
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeNextActionFilterAsync()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeInnerFilterAsync()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Routing.EndpointMiddleware.<Invoke>g__AwaitRequestTask|7_0(Endpoint endpoint, Task requestTask, ILogger logger)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Swashbuckle.AspNetCore.SwaggerUI.SwaggerUIMiddleware.Invoke(HttpContext httpContext)
+   at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)
+   at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)
+2026-10-15 11:12:57 [INF] Request finished HTTP/2 POST https://localhost:44392/api/NguoiDung/them - 500 null text/plain; charset=utf-8 4885.7562ms
+2026-10-15 11:13:02 [INF] Request starting HTTP/2 POST https://localhost:44392/api/NguoiDung/them - application/json 217
+2026-10-15 11:13:02 [INF] CORS policy execution successful.
+2026-10-15 11:13:02 [INF] Executing endpoint 'API.Controllers.NguoiDungController.Them (PHongkhamDB)'
+2026-10-15 11:13:02 [INF] Route matched with {action = "Them", controller = "NguoiDung"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Them(Model.NguoiDungModel) on controller API.Controllers.NguoiDungController (PHongkhamDB).
+2026-10-15 11:13:04 [INF] Executed action API.Controllers.NguoiDungController.Them (PHongkhamDB) in 1874.6683ms
+2026-10-15 11:13:04 [INF] Executed endpoint 'API.Controllers.NguoiDungController.Them (PHongkhamDB)'
+2026-10-15 11:13:04 [ERR] An unhandled exception has occurred while executing the request.
+System.Exception: Violation of UNIQUE KEY constraint 'UQ__nguoi_du__ABA0D027D28C5EBA'. Cannot insert duplicate key in object 'dbo.nguoi_dung'. The duplicate key value is (sting).
+The statement has been terminated.
+   at DAL.NguoiDungRepository.Them(NguoiDungModel model) in G:\0_Năm3\hướng dịch vụ\PHongkhamDB\DAL\NguoiDungRepository.cs:line 86
+   at BLL.NguoiDungBusiness.Them(NguoiDungModel model) in G:\0_Năm3\hướng dịch vụ\PHongkhamDB\BLL\NguoiDungBusiness.cs:line 61
+   at API.Controllers.NguoiDungController.Them(NguoiDungModel model) in G:\0_Năm3\hướng dịch vụ\PHongkhamDB\Controller\NguoiDungController.cs:line 43
+   at lambda_method9(Closure, Object, Object[])
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.SyncActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeActionMethodAsync()
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeNextActionFilterAsync()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeInnerFilterAsync()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Routing.EndpointMiddleware.<Invoke>g__AwaitRequestTask|7_0(Endpoint endpoint, Task requestTask, ILogger logger)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Swashbuckle.AspNetCore.SwaggerUI.SwaggerUIMiddleware.Invoke(HttpContext httpContext)
+   at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)
+   at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)
+2026-10-15 11:13:04 [INF] Request finished HTTP/2 POST https://localhost:44392/api/NguoiDung/them - 500 null text/plain; charset=utf-8 1883.1467ms

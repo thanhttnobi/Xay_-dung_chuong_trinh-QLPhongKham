@@ -1,0 +1,465 @@
+2026-10-21 08:37:29 [INF] User profile is available. Using 'C:\Users\DO NAM THANH\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-10-21 08:37:29 [INF] Request starting HTTP/2 GET https://localhost:44392/swagger - null null
+2026-10-21 08:37:29 [INF] Application started. Press Ctrl+C to shut down.
+2026-10-21 08:37:29 [INF] Hosting environment: Development
+2026-10-21 08:37:29 [INF] Content root path: G:\0_Năm3\hướng dịch vụ\PHongkhamDB
+2026-10-21 08:37:30 [INF] Request starting HTTP/2 GET https://localhost:44392/swagger/index.html - null null
+2026-10-21 08:37:30 [INF] Request finished HTTP/2 GET https://localhost:44392/swagger - 301 null null 940.9174ms
+2026-10-21 08:37:30 [INF] Request finished HTTP/2 GET https://localhost:44392/swagger/index.html - 200 null text/html;charset=utf-8 195.9484ms
+2026-10-21 08:37:30 [INF] Request starting HTTP/2 GET https://localhost:44392/swagger/swagger-ui-bundle.js - null null
+2026-10-21 08:37:30 [INF] Request starting HTTP/2 GET https://localhost:44392/swagger/swagger-ui-standalone-preset.js - null null
+2026-10-21 08:37:30 [INF] Request starting HTTP/2 GET https://localhost:44392/swagger/swagger-ui.css - null null
+2026-10-21 08:37:30 [INF] Request starting HTTP/2 GET https://localhost:44392/_framework/aspnetcore-browser-refresh.js - null null
+2026-10-21 08:37:30 [INF] Request starting HTTP/2 GET https://localhost:44392/_vs/browserLink - null null
+2026-10-21 08:37:30 [INF] Request finished HTTP/2 GET https://localhost:44392/_framework/aspnetcore-browser-refresh.js - 200 16507 application/javascript; charset=utf-8 24.3142ms
+2026-10-21 08:37:30 [INF] Sending file. Request path: '/swagger-ui-standalone-preset.js'. Physical path: 'N/A'
+2026-10-21 08:37:30 [INF] Sending file. Request path: '/swagger-ui.css'. Physical path: 'N/A'
+2026-10-21 08:37:30 [INF] Request finished HTTP/2 GET https://localhost:44392/swagger/swagger-ui.css - 200 152034 text/css 91.2717ms
+2026-10-21 08:37:30 [INF] Request finished HTTP/2 GET https://localhost:44392/swagger/swagger-ui-standalone-preset.js - 200 230280 text/javascript 128.0359ms
+2026-10-21 08:37:30 [INF] Sending file. Request path: '/swagger-ui-bundle.js'. Physical path: 'N/A'
+2026-10-21 08:37:30 [INF] Request finished HTTP/2 GET https://localhost:44392/swagger/swagger-ui-bundle.js - 200 1456926 text/javascript 226.268ms
+2026-10-21 08:37:30 [INF] Request finished HTTP/2 GET https://localhost:44392/_vs/browserLink - 200 null text/javascript; charset=UTF-8 205.7671ms
+2026-10-21 08:37:30 [INF] Request starting HTTP/2 GET https://localhost:44392/swagger/v1/swagger.json - null null
+2026-10-21 08:37:30 [INF] Request finished HTTP/2 GET https://localhost:44392/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 38.7227ms
+2026-10-21 08:39:50 [INF] Request starting HTTP/2 GET https://localhost:44392/api/BenhNhan/danh-sach?tuKhoa=nam - null null
+2026-10-21 08:39:52 [INF] Executing endpoint 'API.Controllers.BenhNhanController.LayDanhSach (PHongkhamDB)'
+2026-10-21 08:39:53 [INF] Route matched with {action = "LayDanhSach", controller = "BenhNhan"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult LayDanhSach(System.String) on controller API.Controllers.BenhNhanController (PHongkhamDB).
+2026-10-21 08:39:53 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[Model.BenhNhanModel, PHongkhamDB, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-10-21 08:39:53 [INF] Executed action API.Controllers.BenhNhanController.LayDanhSach (PHongkhamDB) in 531.6677ms
+2026-10-21 08:39:53 [INF] Executed endpoint 'API.Controllers.BenhNhanController.LayDanhSach (PHongkhamDB)'
+2026-10-21 08:39:53 [INF] Request finished HTTP/2 GET https://localhost:44392/api/BenhNhan/danh-sach?tuKhoa=nam - 200 null application/json; charset=utf-8 2813.4022ms
+2026-10-21 08:42:35 [INF] Request starting HTTP/2 GET https://localhost:44392/api/BenhNhan/danh-sach?tuKhoa=Do%20Nam%20C - application/json 139
+2026-10-21 08:42:35 [INF] Executing endpoint 'API.Controllers.BenhNhanController.LayDanhSach (PHongkhamDB)'
+2026-10-21 08:42:35 [INF] Route matched with {action = "LayDanhSach", controller = "BenhNhan"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult LayDanhSach(System.String) on controller API.Controllers.BenhNhanController (PHongkhamDB).
+2026-10-21 08:42:35 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[Model.BenhNhanModel, PHongkhamDB, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-10-21 08:42:35 [INF] Executed action API.Controllers.BenhNhanController.LayDanhSach (PHongkhamDB) in 66.8698ms
+2026-10-21 08:42:35 [INF] Executed endpoint 'API.Controllers.BenhNhanController.LayDanhSach (PHongkhamDB)'
+2026-10-21 08:42:35 [INF] Request finished HTTP/2 GET https://localhost:44392/api/BenhNhan/danh-sach?tuKhoa=Do%20Nam%20C - 200 null application/json; charset=utf-8 76.2819ms
+2026-10-21 08:43:08 [INF] Request starting HTTP/2 GET https://localhost:44392/api/BenhNhan/danh-sach?tuKhoa=Nam - application/json 139
+2026-10-21 08:43:08 [INF] Executing endpoint 'API.Controllers.BenhNhanController.LayDanhSach (PHongkhamDB)'
+2026-10-21 08:43:08 [INF] Route matched with {action = "LayDanhSach", controller = "BenhNhan"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult LayDanhSach(System.String) on controller API.Controllers.BenhNhanController (PHongkhamDB).
+2026-10-21 08:43:08 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[Model.BenhNhanModel, PHongkhamDB, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-10-21 08:43:08 [INF] Executed action API.Controllers.BenhNhanController.LayDanhSach (PHongkhamDB) in 6.0378ms
+2026-10-21 08:43:08 [INF] Executed endpoint 'API.Controllers.BenhNhanController.LayDanhSach (PHongkhamDB)'
+2026-10-21 08:43:08 [INF] Request finished HTTP/2 GET https://localhost:44392/api/BenhNhan/danh-sach?tuKhoa=Nam - 200 null application/json; charset=utf-8 10.9355ms
+2026-10-21 08:43:29 [INF] Request starting HTTP/2 GET https://localhost:44392/api/BenhNhan/danh-sach?tuKhoa=N%E1%BB%AF - application/json 139
+2026-10-21 08:43:29 [INF] Executing endpoint 'API.Controllers.BenhNhanController.LayDanhSach (PHongkhamDB)'
+2026-10-21 08:43:29 [INF] Route matched with {action = "LayDanhSach", controller = "BenhNhan"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult LayDanhSach(System.String) on controller API.Controllers.BenhNhanController (PHongkhamDB).
+2026-10-21 08:43:29 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[Model.BenhNhanModel, PHongkhamDB, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-10-21 08:43:29 [INF] Executed action API.Controllers.BenhNhanController.LayDanhSach (PHongkhamDB) in 20.8401ms
+2026-10-21 08:43:29 [INF] Executed endpoint 'API.Controllers.BenhNhanController.LayDanhSach (PHongkhamDB)'
+2026-10-21 08:43:29 [INF] Request finished HTTP/2 GET https://localhost:44392/api/BenhNhan/danh-sach?tuKhoa=N%E1%BB%AF - 200 null application/json; charset=utf-8 26.5413ms
+2026-10-21 08:43:37 [INF] Request starting HTTP/2 GET https://localhost:44392/api/BenhNhan/danh-sach?tuKhoa=C - application/json 139
+2026-10-21 08:43:37 [INF] Executing endpoint 'API.Controllers.BenhNhanController.LayDanhSach (PHongkhamDB)'
+2026-10-21 08:43:37 [INF] Route matched with {action = "LayDanhSach", controller = "BenhNhan"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult LayDanhSach(System.String) on controller API.Controllers.BenhNhanController (PHongkhamDB).
+2026-10-21 08:43:37 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[Model.BenhNhanModel, PHongkhamDB, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-10-21 08:43:37 [INF] Executed action API.Controllers.BenhNhanController.LayDanhSach (PHongkhamDB) in 9.4973ms
+2026-10-21 08:43:37 [INF] Executed endpoint 'API.Controllers.BenhNhanController.LayDanhSach (PHongkhamDB)'
+2026-10-21 08:43:37 [INF] Request finished HTTP/2 GET https://localhost:44392/api/BenhNhan/danh-sach?tuKhoa=C - 200 null application/json; charset=utf-8 11.929ms
+2026-10-21 08:44:13 [INF] Request starting HTTP/2 GET https://localhost:44392/api/BenhNhan/danh-sach?tuKhoa= - application/json 139
+2026-10-21 08:44:13 [INF] Executing endpoint 'API.Controllers.BenhNhanController.LayDanhSach (PHongkhamDB)'
+2026-10-21 08:44:13 [INF] Route matched with {action = "LayDanhSach", controller = "BenhNhan"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult LayDanhSach(System.String) on controller API.Controllers.BenhNhanController (PHongkhamDB).
+2026-10-21 08:44:13 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[Model.BenhNhanModel, PHongkhamDB, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-10-21 08:44:13 [INF] Executed action API.Controllers.BenhNhanController.LayDanhSach (PHongkhamDB) in 5.675ms
+2026-10-21 08:44:13 [INF] Executed endpoint 'API.Controllers.BenhNhanController.LayDanhSach (PHongkhamDB)'
+2026-10-21 08:44:13 [INF] Request finished HTTP/2 GET https://localhost:44392/api/BenhNhan/danh-sach?tuKhoa= - 200 null application/json; charset=utf-8 34.8154ms
+2026-10-21 08:44:51 [INF] Request starting HTTP/2 GET https://localhost:44392/api/BenhNhan/lay-theo-id/3 - null null
+2026-10-21 08:44:51 [INF] Executing endpoint 'API.Controllers.BenhNhanController.LayTheoId (PHongkhamDB)'
+2026-10-21 08:44:51 [INF] Route matched with {action = "LayTheoId", controller = "BenhNhan"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult LayTheoId(Int32) on controller API.Controllers.BenhNhanController (PHongkhamDB).
+2026-10-21 08:44:51 [INF] Executing OkObjectResult, writing value of type 'Model.BenhNhanModel'.
+2026-10-21 08:44:51 [INF] Executed action API.Controllers.BenhNhanController.LayTheoId (PHongkhamDB) in 11.9949ms
+2026-10-21 08:44:51 [INF] Executed endpoint 'API.Controllers.BenhNhanController.LayTheoId (PHongkhamDB)'
+2026-10-21 08:44:51 [INF] Request finished HTTP/2 GET https://localhost:44392/api/BenhNhan/lay-theo-id/3 - 200 null application/json; charset=utf-8 51.724ms
+2026-10-21 08:47:14 [INF] Request starting HTTP/2 GET https://localhost:44392/api/BenhNhan/lay-theo-id/3 - application/json 139
+2026-10-21 08:47:14 [INF] Executing endpoint 'API.Controllers.BenhNhanController.LayTheoId (PHongkhamDB)'
+2026-10-21 08:47:14 [INF] Route matched with {action = "LayTheoId", controller = "BenhNhan"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult LayTheoId(Int32) on controller API.Controllers.BenhNhanController (PHongkhamDB).
+2026-10-21 08:47:14 [INF] Executing OkObjectResult, writing value of type 'Model.BenhNhanModel'.
+2026-10-21 08:47:14 [INF] Executed action API.Controllers.BenhNhanController.LayTheoId (PHongkhamDB) in 20.8227ms
+2026-10-21 08:47:14 [INF] Executed endpoint 'API.Controllers.BenhNhanController.LayTheoId (PHongkhamDB)'
+2026-10-21 08:47:14 [INF] Request finished HTTP/2 GET https://localhost:44392/api/BenhNhan/lay-theo-id/3 - 200 null application/json; charset=utf-8 23.0487ms
+2026-10-21 08:47:19 [INF] Request starting HTTP/2 GET https://localhost:44392/api/BenhNhan/lay-theo-id/ - application/json 139
+2026-10-21 08:47:19 [INF] Request finished HTTP/2 GET https://localhost:44392/api/BenhNhan/lay-theo-id/ - 404 null null 3.0728ms
+2026-10-21 08:47:19 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:44392/api/BenhNhan/lay-theo-id/, Response status code: 404
+2026-10-21 08:47:23 [INF] Request starting HTTP/2 GET https://localhost:44392/api/BenhNhan/lay-theo-id/1 - application/json 139
+2026-10-21 08:47:23 [INF] Executing endpoint 'API.Controllers.BenhNhanController.LayTheoId (PHongkhamDB)'
+2026-10-21 08:47:23 [INF] Route matched with {action = "LayTheoId", controller = "BenhNhan"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult LayTheoId(Int32) on controller API.Controllers.BenhNhanController (PHongkhamDB).
+2026-10-21 08:47:23 [INF] Executing OkObjectResult, writing value of type 'Model.BenhNhanModel'.
+2026-10-21 08:47:23 [INF] Executed action API.Controllers.BenhNhanController.LayTheoId (PHongkhamDB) in 1.7323ms
+2026-10-21 08:47:23 [INF] Executed endpoint 'API.Controllers.BenhNhanController.LayTheoId (PHongkhamDB)'
+2026-10-21 08:47:23 [INF] Request finished HTTP/2 GET https://localhost:44392/api/BenhNhan/lay-theo-id/1 - 200 null application/json; charset=utf-8 2.6667ms
+2026-10-21 08:47:34 [INF] Request starting HTTP/2 GET https://localhost:44392/api/BenhNhan/lay-theo-id/2 - application/json 139
+2026-10-21 08:47:34 [INF] Executing endpoint 'API.Controllers.BenhNhanController.LayTheoId (PHongkhamDB)'
+2026-10-21 08:47:34 [INF] Route matched with {action = "LayTheoId", controller = "BenhNhan"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult LayTheoId(Int32) on controller API.Controllers.BenhNhanController (PHongkhamDB).
+2026-10-21 08:47:34 [INF] Executing OkObjectResult, writing value of type 'Model.BenhNhanModel'.
+2026-10-21 08:47:34 [INF] Executed action API.Controllers.BenhNhanController.LayTheoId (PHongkhamDB) in 3.296ms
+2026-10-21 08:47:34 [INF] Executed endpoint 'API.Controllers.BenhNhanController.LayTheoId (PHongkhamDB)'
+2026-10-21 08:47:34 [INF] Request finished HTTP/2 GET https://localhost:44392/api/BenhNhan/lay-theo-id/2 - 200 null application/json; charset=utf-8 4.8709ms
+2026-10-21 08:49:50 [INF] Request starting HTTP/2 POST https://localhost:44392/api/BenhNhan/them - application/json 226
+2026-10-21 08:49:50 [INF] CORS policy execution successful.
+2026-10-21 08:49:50 [INF] Executing endpoint 'API.Controllers.BenhNhanController.Them (PHongkhamDB)'
+2026-10-21 08:49:50 [INF] Route matched with {action = "Them", controller = "BenhNhan"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Them(Model.BenhNhanModel) on controller API.Controllers.BenhNhanController (PHongkhamDB).
+2026-10-21 08:49:50 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType0`1[[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-10-21 08:49:50 [INF] Executed action API.Controllers.BenhNhanController.Them (PHongkhamDB) in 110.2891ms
+2026-10-21 08:49:50 [INF] Executed endpoint 'API.Controllers.BenhNhanController.Them (PHongkhamDB)'
+2026-10-21 08:49:50 [INF] Request finished HTTP/2 POST https://localhost:44392/api/BenhNhan/them - 200 null application/json; charset=utf-8 130.1645ms
+2026-10-21 08:51:10 [INF] Request starting HTTP/2 POST https://localhost:44392/api/BenhNhan/them - application/json 236
+2026-10-21 08:51:10 [INF] Executing endpoint 'API.Controllers.BenhNhanController.Them (PHongkhamDB)'
+2026-10-21 08:51:10 [INF] Route matched with {action = "Them", controller = "BenhNhan"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Them(Model.BenhNhanModel) on controller API.Controllers.BenhNhanController (PHongkhamDB).
+2026-10-21 08:51:10 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType0`1[[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-10-21 08:51:10 [INF] Executed action API.Controllers.BenhNhanController.Them (PHongkhamDB) in 31.4904ms
+2026-10-21 08:51:10 [INF] Executed endpoint 'API.Controllers.BenhNhanController.Them (PHongkhamDB)'
+2026-10-21 08:51:10 [INF] Request finished HTTP/2 POST https://localhost:44392/api/BenhNhan/them - 200 null application/json; charset=utf-8 33.2787ms
+2026-10-21 08:53:21 [INF] Request starting HTTP/2 GET https://localhost:44392/api/BenhNhan/danh-sach?tuKhoa=test - null null
+2026-10-21 08:53:21 [INF] Executing endpoint 'API.Controllers.BenhNhanController.LayDanhSach (PHongkhamDB)'
+2026-10-21 08:53:21 [INF] Route matched with {action = "LayDanhSach", controller = "BenhNhan"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult LayDanhSach(System.String) on controller API.Controllers.BenhNhanController (PHongkhamDB).
+2026-10-21 08:53:21 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[Model.BenhNhanModel, PHongkhamDB, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-10-21 08:53:21 [INF] Executed action API.Controllers.BenhNhanController.LayDanhSach (PHongkhamDB) in 27.6574ms
+2026-10-21 08:53:21 [INF] Executed endpoint 'API.Controllers.BenhNhanController.LayDanhSach (PHongkhamDB)'
+2026-10-21 08:53:21 [INF] Request finished HTTP/2 GET https://localhost:44392/api/BenhNhan/danh-sach?tuKhoa=test - 200 null application/json; charset=utf-8 33.8042ms
+2026-10-21 08:54:31 [INF] Request starting HTTP/2 PUT https://localhost:44392/api/BenhNhan/sua - application/json 229
+2026-10-21 08:54:31 [INF] CORS policy execution successful.
+2026-10-21 08:54:31 [INF] Executing endpoint 'API.Controllers.BenhNhanController.Sua (PHongkhamDB)'
+2026-10-21 08:54:31 [INF] Route matched with {action = "Sua", controller = "BenhNhan"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Sua(Model.BenhNhanModel) on controller API.Controllers.BenhNhanController (PHongkhamDB).
+2026-10-21 08:54:31 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType0`1[[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-10-21 08:54:31 [INF] Executed action API.Controllers.BenhNhanController.Sua (PHongkhamDB) in 54.0886ms
+2026-10-21 08:54:31 [INF] Executed endpoint 'API.Controllers.BenhNhanController.Sua (PHongkhamDB)'
+2026-10-21 08:54:31 [INF] Request finished HTTP/2 PUT https://localhost:44392/api/BenhNhan/sua - 200 null application/json; charset=utf-8 57.1875ms
+2026-10-21 08:55:21 [INF] Request starting HTTP/2 PUT https://localhost:44392/api/BenhNhan/sua - application/json 239
+2026-10-21 08:55:21 [INF] Executing endpoint 'API.Controllers.BenhNhanController.Sua (PHongkhamDB)'
+2026-10-21 08:55:21 [INF] Route matched with {action = "Sua", controller = "BenhNhan"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Sua(Model.BenhNhanModel) on controller API.Controllers.BenhNhanController (PHongkhamDB).
+2026-10-21 08:55:21 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType0`1[[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-10-21 08:55:21 [INF] Executed action API.Controllers.BenhNhanController.Sua (PHongkhamDB) in 7.2041ms
+2026-10-21 08:55:21 [INF] Executed endpoint 'API.Controllers.BenhNhanController.Sua (PHongkhamDB)'
+2026-10-21 08:55:21 [INF] Request finished HTTP/2 PUT https://localhost:44392/api/BenhNhan/sua - 200 null application/json; charset=utf-8 11.08ms
+2026-10-21 08:55:29 [INF] Request starting HTTP/2 PUT https://localhost:44392/api/BenhNhan/sua - application/json 229
+2026-10-21 08:55:29 [INF] CORS policy execution successful.
+2026-10-21 08:55:29 [INF] Executing endpoint 'API.Controllers.BenhNhanController.Sua (PHongkhamDB)'
+2026-10-21 08:55:29 [INF] Route matched with {action = "Sua", controller = "BenhNhan"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Sua(Model.BenhNhanModel) on controller API.Controllers.BenhNhanController (PHongkhamDB).
+2026-10-21 08:55:29 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType0`1[[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-10-21 08:55:29 [INF] Executed action API.Controllers.BenhNhanController.Sua (PHongkhamDB) in 5.0568ms
+2026-10-21 08:55:29 [INF] Executed endpoint 'API.Controllers.BenhNhanController.Sua (PHongkhamDB)'
+2026-10-21 08:55:29 [INF] Request finished HTTP/2 PUT https://localhost:44392/api/BenhNhan/sua - 200 null application/json; charset=utf-8 6.2477ms
+2026-10-21 08:55:40 [INF] Request starting HTTP/2 PUT https://localhost:44392/api/BenhNhan/sua - application/json 230
+2026-10-21 08:55:40 [INF] CORS policy execution successful.
+2026-10-21 08:55:40 [INF] Executing endpoint 'API.Controllers.BenhNhanController.Sua (PHongkhamDB)'
+2026-10-21 08:55:40 [INF] Route matched with {action = "Sua", controller = "BenhNhan"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Sua(Model.BenhNhanModel) on controller API.Controllers.BenhNhanController (PHongkhamDB).
+2026-10-21 08:55:40 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType0`1[[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-10-21 08:55:40 [INF] Executed action API.Controllers.BenhNhanController.Sua (PHongkhamDB) in 7.2615ms
+2026-10-21 08:55:40 [INF] Executed endpoint 'API.Controllers.BenhNhanController.Sua (PHongkhamDB)'
+2026-10-21 08:55:40 [INF] Request finished HTTP/2 PUT https://localhost:44392/api/BenhNhan/sua - 200 null application/json; charset=utf-8 8.4857ms
+2026-10-21 08:55:58 [INF] Request starting HTTP/2 PUT https://localhost:44392/api/BenhNhan/sua - application/json 240
+2026-10-21 08:55:58 [INF] Executing endpoint 'API.Controllers.BenhNhanController.Sua (PHongkhamDB)'
+2026-10-21 08:55:58 [INF] Route matched with {action = "Sua", controller = "BenhNhan"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Sua(Model.BenhNhanModel) on controller API.Controllers.BenhNhanController (PHongkhamDB).
+2026-10-21 08:55:58 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType0`1[[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-10-21 08:55:58 [INF] Executed action API.Controllers.BenhNhanController.Sua (PHongkhamDB) in 3.228ms
+2026-10-21 08:55:58 [INF] Executed endpoint 'API.Controllers.BenhNhanController.Sua (PHongkhamDB)'
+2026-10-21 08:55:58 [INF] Request finished HTTP/2 PUT https://localhost:44392/api/BenhNhan/sua - 200 null application/json; charset=utf-8 4.5993ms
+2026-10-21 08:56:11 [INF] Request starting HTTP/2 GET https://localhost:44392/api/BenhNhan/danh-sach?tuKhoa=test - null null
+2026-10-21 08:56:11 [INF] Executing endpoint 'API.Controllers.BenhNhanController.LayDanhSach (PHongkhamDB)'
+2026-10-21 08:56:11 [INF] Route matched with {action = "LayDanhSach", controller = "BenhNhan"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult LayDanhSach(System.String) on controller API.Controllers.BenhNhanController (PHongkhamDB).
+2026-10-21 08:56:11 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[Model.BenhNhanModel, PHongkhamDB, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-10-21 08:56:11 [INF] Executed action API.Controllers.BenhNhanController.LayDanhSach (PHongkhamDB) in 11.7191ms
+2026-10-21 08:56:11 [INF] Executed endpoint 'API.Controllers.BenhNhanController.LayDanhSach (PHongkhamDB)'
+2026-10-21 08:56:11 [INF] Request finished HTTP/2 GET https://localhost:44392/api/BenhNhan/danh-sach?tuKhoa=test - 200 null application/json; charset=utf-8 14.4401ms
+2026-10-21 08:56:25 [INF] Request starting HTTP/2 GET https://localhost:44392/api/BenhNhan/danh-sach - null null
+2026-10-21 08:56:25 [INF] Executing endpoint 'API.Controllers.BenhNhanController.LayDanhSach (PHongkhamDB)'
+2026-10-21 08:56:25 [INF] Route matched with {action = "LayDanhSach", controller = "BenhNhan"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult LayDanhSach(System.String) on controller API.Controllers.BenhNhanController (PHongkhamDB).
+2026-10-21 08:56:25 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[Model.BenhNhanModel, PHongkhamDB, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-10-21 08:56:25 [INF] Executed action API.Controllers.BenhNhanController.LayDanhSach (PHongkhamDB) in 1.7825ms
+2026-10-21 08:56:25 [INF] Executed endpoint 'API.Controllers.BenhNhanController.LayDanhSach (PHongkhamDB)'
+2026-10-21 08:56:25 [INF] Request finished HTTP/2 GET https://localhost:44392/api/BenhNhan/danh-sach - 200 null application/json; charset=utf-8 2.8272ms
+2026-10-21 08:57:31 [INF] Request starting HTTP/2 PUT https://localhost:44392/api/BenhNhan/sua - application/json 288
+2026-10-21 08:57:31 [INF] Executing endpoint 'API.Controllers.BenhNhanController.Sua (PHongkhamDB)'
+2026-10-21 08:57:31 [INF] Route matched with {action = "Sua", controller = "BenhNhan"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Sua(Model.BenhNhanModel) on controller API.Controllers.BenhNhanController (PHongkhamDB).
+2026-10-21 08:57:31 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType0`1[[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-10-21 08:57:31 [INF] Executed action API.Controllers.BenhNhanController.Sua (PHongkhamDB) in 26.0857ms
+2026-10-21 08:57:31 [INF] Executed endpoint 'API.Controllers.BenhNhanController.Sua (PHongkhamDB)'
+2026-10-21 08:57:31 [INF] Request finished HTTP/2 PUT https://localhost:44392/api/BenhNhan/sua - 200 null application/json; charset=utf-8 27.2217ms
+2026-10-21 08:57:45 [INF] Request starting HTTP/2 GET https://localhost:44392/api/BenhNhan/danh-sach?tuKhoa=C - null null
+2026-10-21 08:57:45 [INF] Executing endpoint 'API.Controllers.BenhNhanController.LayDanhSach (PHongkhamDB)'
+2026-10-21 08:57:45 [INF] Route matched with {action = "LayDanhSach", controller = "BenhNhan"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult LayDanhSach(System.String) on controller API.Controllers.BenhNhanController (PHongkhamDB).
+2026-10-21 08:57:45 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[Model.BenhNhanModel, PHongkhamDB, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-10-21 08:57:45 [INF] Executed action API.Controllers.BenhNhanController.LayDanhSach (PHongkhamDB) in 35.421ms
+2026-10-21 08:57:45 [INF] Executed endpoint 'API.Controllers.BenhNhanController.LayDanhSach (PHongkhamDB)'
+2026-10-21 08:57:45 [INF] Request finished HTTP/2 GET https://localhost:44392/api/BenhNhan/danh-sach?tuKhoa=C - 200 null application/json; charset=utf-8 37.9376ms
+2026-10-21 08:58:17 [INF] Request starting HTTP/2 PUT https://localhost:44392/api/BenhNhan/sua - application/json 293
+2026-10-21 08:58:17 [INF] Executing endpoint 'API.Controllers.BenhNhanController.Sua (PHongkhamDB)'
+2026-10-21 08:58:17 [INF] Route matched with {action = "Sua", controller = "BenhNhan"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Sua(Model.BenhNhanModel) on controller API.Controllers.BenhNhanController (PHongkhamDB).
+2026-10-21 08:58:17 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType0`1[[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-10-21 08:58:17 [INF] Executed action API.Controllers.BenhNhanController.Sua (PHongkhamDB) in 16.463ms
+2026-10-21 08:58:17 [INF] Executed endpoint 'API.Controllers.BenhNhanController.Sua (PHongkhamDB)'
+2026-10-21 08:58:17 [INF] Request finished HTTP/2 PUT https://localhost:44392/api/BenhNhan/sua - 200 null application/json; charset=utf-8 17.2152ms
+2026-10-21 08:58:27 [INF] Request starting HTTP/2 PUT https://localhost:44392/api/BenhNhan/sua - application/json 302
+2026-10-21 08:58:27 [INF] Executing endpoint 'API.Controllers.BenhNhanController.Sua (PHongkhamDB)'
+2026-10-21 08:58:27 [INF] Route matched with {action = "Sua", controller = "BenhNhan"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Sua(Model.BenhNhanModel) on controller API.Controllers.BenhNhanController (PHongkhamDB).
+2026-10-21 08:58:27 [INF] Executing BadRequestObjectResult, writing value of type 'Microsoft.AspNetCore.Mvc.ValidationProblemDetails'.
+2026-10-21 08:58:27 [INF] Executed action API.Controllers.BenhNhanController.Sua (PHongkhamDB) in 51.4914ms
+2026-10-21 08:58:27 [INF] Executed endpoint 'API.Controllers.BenhNhanController.Sua (PHongkhamDB)'
+2026-10-21 08:58:27 [INF] Request finished HTTP/2 PUT https://localhost:44392/api/BenhNhan/sua - 400 null application/problem+json; charset=utf-8 53.0481ms
+2026-10-21 08:58:44 [INF] Request starting HTTP/2 PUT https://localhost:44392/api/BenhNhan/sua - application/json 294
+2026-10-21 08:58:44 [INF] Executing endpoint 'API.Controllers.BenhNhanController.Sua (PHongkhamDB)'
+2026-10-21 08:58:44 [INF] Route matched with {action = "Sua", controller = "BenhNhan"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Sua(Model.BenhNhanModel) on controller API.Controllers.BenhNhanController (PHongkhamDB).
+2026-10-21 08:58:44 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType0`1[[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-10-21 08:58:44 [INF] Executed action API.Controllers.BenhNhanController.Sua (PHongkhamDB) in 3.1325ms
+2026-10-21 08:58:44 [INF] Executed endpoint 'API.Controllers.BenhNhanController.Sua (PHongkhamDB)'
+2026-10-21 08:58:44 [INF] Request finished HTTP/2 PUT https://localhost:44392/api/BenhNhan/sua - 200 null application/json; charset=utf-8 4.665ms
+2026-10-21 08:58:55 [INF] Request starting HTTP/2 GET https://localhost:44392/api/BenhNhan/danh-sach?tuKhoa=C - null null
+2026-10-21 08:58:55 [INF] Executing endpoint 'API.Controllers.BenhNhanController.LayDanhSach (PHongkhamDB)'
+2026-10-21 08:58:55 [INF] Route matched with {action = "LayDanhSach", controller = "BenhNhan"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult LayDanhSach(System.String) on controller API.Controllers.BenhNhanController (PHongkhamDB).
+2026-10-21 08:58:55 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[Model.BenhNhanModel, PHongkhamDB, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-10-21 08:58:55 [INF] Executed action API.Controllers.BenhNhanController.LayDanhSach (PHongkhamDB) in 13.1783ms
+2026-10-21 08:58:55 [INF] Executed endpoint 'API.Controllers.BenhNhanController.LayDanhSach (PHongkhamDB)'
+2026-10-21 08:58:55 [INF] Request finished HTTP/2 GET https://localhost:44392/api/BenhNhan/danh-sach?tuKhoa=C - 200 null application/json; charset=utf-8 14.2955ms
+2026-10-21 08:59:10 [INF] Request starting HTTP/2 GET https://localhost:44392/api/BenhNhan/danh-sach - null null
+2026-10-21 08:59:10 [INF] Executing endpoint 'API.Controllers.BenhNhanController.LayDanhSach (PHongkhamDB)'
+2026-10-21 08:59:10 [INF] Route matched with {action = "LayDanhSach", controller = "BenhNhan"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult LayDanhSach(System.String) on controller API.Controllers.BenhNhanController (PHongkhamDB).
+2026-10-21 08:59:10 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[Model.BenhNhanModel, PHongkhamDB, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-10-21 08:59:10 [INF] Executed action API.Controllers.BenhNhanController.LayDanhSach (PHongkhamDB) in 4.5016ms
+2026-10-21 08:59:10 [INF] Executed endpoint 'API.Controllers.BenhNhanController.LayDanhSach (PHongkhamDB)'
+2026-10-21 08:59:10 [INF] Request finished HTTP/2 GET https://localhost:44392/api/BenhNhan/danh-sach - 200 null application/json; charset=utf-8 5.7943ms
+2026-10-21 09:00:42 [INF] Request starting HTTP/2 POST https://localhost:44392/api/BenhNhan/them - application/json 241
+2026-10-21 09:00:42 [INF] Executing endpoint 'API.Controllers.BenhNhanController.Them (PHongkhamDB)'
+2026-10-21 09:00:42 [INF] Route matched with {action = "Them", controller = "BenhNhan"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Them(Model.BenhNhanModel) on controller API.Controllers.BenhNhanController (PHongkhamDB).
+2026-10-21 09:00:42 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType0`1[[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-10-21 09:00:42 [INF] Executed action API.Controllers.BenhNhanController.Them (PHongkhamDB) in 18.3233ms
+2026-10-21 09:00:42 [INF] Executed endpoint 'API.Controllers.BenhNhanController.Them (PHongkhamDB)'
+2026-10-21 09:00:42 [INF] Request finished HTTP/2 POST https://localhost:44392/api/BenhNhan/them - 200 null application/json; charset=utf-8 20.6871ms
+2026-10-21 09:02:09 [INF] Request starting HTTP/2 GET https://localhost:44392/api/HoaDon/danh-sach - null null
+2026-10-21 09:02:09 [INF] Executing endpoint 'API.Controllers.HoaDonController.LayDanhSach (PHongkhamDB)'
+2026-10-21 09:02:09 [INF] Route matched with {action = "LayDanhSach", controller = "HoaDon"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult LayDanhSach() on controller API.Controllers.HoaDonController (PHongkhamDB).
+2026-10-21 09:02:10 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[Model.HoaDonModel, PHongkhamDB, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-10-21 09:02:10 [INF] Executed action API.Controllers.HoaDonController.LayDanhSach (PHongkhamDB) in 95.8452ms
+2026-10-21 09:02:10 [INF] Executed endpoint 'API.Controllers.HoaDonController.LayDanhSach (PHongkhamDB)'
+2026-10-21 09:02:10 [INF] Request finished HTTP/2 GET https://localhost:44392/api/HoaDon/danh-sach - 200 null application/json; charset=utf-8 104.3716ms
+2026-10-21 09:02:44 [INF] Request starting HTTP/2 GET https://localhost:44392/api/HoaDon/danh-sach - application/json 241
+2026-10-21 09:02:44 [INF] Executing endpoint 'API.Controllers.HoaDonController.LayDanhSach (PHongkhamDB)'
+2026-10-21 09:02:44 [INF] Route matched with {action = "LayDanhSach", controller = "HoaDon"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult LayDanhSach() on controller API.Controllers.HoaDonController (PHongkhamDB).
+2026-10-21 09:02:44 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[Model.HoaDonModel, PHongkhamDB, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-10-21 09:02:44 [INF] Executed action API.Controllers.HoaDonController.LayDanhSach (PHongkhamDB) in 8.4443ms
+2026-10-21 09:02:44 [INF] Executed endpoint 'API.Controllers.HoaDonController.LayDanhSach (PHongkhamDB)'
+2026-10-21 09:02:44 [INF] Request finished HTTP/2 GET https://localhost:44392/api/HoaDon/danh-sach - 200 null application/json; charset=utf-8 15.3162ms
+2026-10-21 09:03:25 [INF] Request starting HTTP/2 GET https://localhost:44392/api/HoaDon/chi-tiet/1 - null null
+2026-10-21 09:03:25 [INF] Executing endpoint 'API.Controllers.HoaDonController.LayChiTietHoaDon (PHongkhamDB)'
+2026-10-21 09:03:25 [INF] Route matched with {action = "LayChiTietHoaDon", controller = "HoaDon"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult LayChiTietHoaDon(Int32) on controller API.Controllers.HoaDonController (PHongkhamDB).
+2026-10-21 09:03:25 [INF] Executing OkObjectResult, writing value of type 'Model.HoaDonModel'.
+2026-10-21 09:03:25 [INF] Executed action API.Controllers.HoaDonController.LayChiTietHoaDon (PHongkhamDB) in 57.328ms
+2026-10-21 09:03:25 [INF] Executed endpoint 'API.Controllers.HoaDonController.LayChiTietHoaDon (PHongkhamDB)'
+2026-10-21 09:03:25 [INF] Request finished HTTP/2 GET https://localhost:44392/api/HoaDon/chi-tiet/1 - 200 null application/json; charset=utf-8 60.2937ms
+2026-10-21 09:03:56 [INF] Request starting HTTP/2 GET https://localhost:44392/api/HoaDon/chi-tiet/1 - application/json 241
+2026-10-21 09:03:56 [INF] Executing endpoint 'API.Controllers.HoaDonController.LayChiTietHoaDon (PHongkhamDB)'
+2026-10-21 09:03:56 [INF] Route matched with {action = "LayChiTietHoaDon", controller = "HoaDon"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult LayChiTietHoaDon(Int32) on controller API.Controllers.HoaDonController (PHongkhamDB).
+2026-10-21 09:03:56 [INF] Executing OkObjectResult, writing value of type 'Model.HoaDonModel'.
+2026-10-21 09:03:56 [INF] Executed action API.Controllers.HoaDonController.LayChiTietHoaDon (PHongkhamDB) in 3.4916ms
+2026-10-21 09:03:56 [INF] Executed endpoint 'API.Controllers.HoaDonController.LayChiTietHoaDon (PHongkhamDB)'
+2026-10-21 09:03:56 [INF] Request finished HTTP/2 GET https://localhost:44392/api/HoaDon/chi-tiet/1 - 200 null application/json; charset=utf-8 5.4029ms
+2026-10-21 09:04:30 [INF] Request starting HTTP/2 GET https://localhost:44392/api/HoaDon/bao-cao-doanh-thu-bac-si?tuNgay=2026-10-01&denNgay=2026-10-30 - null null
+2026-10-21 09:04:30 [INF] Executing endpoint 'API.Controllers.HoaDonController.BaoCaoDoanhThuBacSi (PHongkhamDB)'
+2026-10-21 09:04:30 [INF] Route matched with {action = "BaoCaoDoanhThuBacSi", controller = "HoaDon"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult BaoCaoDoanhThuBacSi(System.Nullable`1[System.DateTime], System.Nullable`1[System.DateTime]) on controller API.Controllers.HoaDonController (PHongkhamDB).
+2026-10-21 09:04:30 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[Model.BaoCaoDoanhThuBacSiModel, PHongkhamDB, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-10-21 09:04:30 [INF] Executed action API.Controllers.HoaDonController.BaoCaoDoanhThuBacSi (PHongkhamDB) in 70.9757ms
+2026-10-21 09:04:30 [INF] Executed endpoint 'API.Controllers.HoaDonController.BaoCaoDoanhThuBacSi (PHongkhamDB)'
+2026-10-21 09:04:30 [INF] Request finished HTTP/2 GET https://localhost:44392/api/HoaDon/bao-cao-doanh-thu-bac-si?tuNgay=2026-10-01&denNgay=2026-10-30 - 200 null application/json; charset=utf-8 82.5498ms
+2026-10-21 09:04:50 [INF] Request starting HTTP/2 GET https://localhost:44392/api/HoaDon/bao-cao-doanh-thu-bac-si?tuNgay=2026-10-01&denNgay=2026-10-30%0A - application/json 241
+2026-10-21 09:04:50 [INF] Executing endpoint 'API.Controllers.HoaDonController.BaoCaoDoanhThuBacSi (PHongkhamDB)'
+2026-10-21 09:04:50 [INF] Route matched with {action = "BaoCaoDoanhThuBacSi", controller = "HoaDon"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult BaoCaoDoanhThuBacSi(System.Nullable`1[System.DateTime], System.Nullable`1[System.DateTime]) on controller API.Controllers.HoaDonController (PHongkhamDB).
+2026-10-21 09:04:50 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[Model.BaoCaoDoanhThuBacSiModel, PHongkhamDB, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-10-21 09:04:50 [INF] Executed action API.Controllers.HoaDonController.BaoCaoDoanhThuBacSi (PHongkhamDB) in 6.6386ms
+2026-10-21 09:04:50 [INF] Executed endpoint 'API.Controllers.HoaDonController.BaoCaoDoanhThuBacSi (PHongkhamDB)'
+2026-10-21 09:04:50 [INF] Request finished HTTP/2 GET https://localhost:44392/api/HoaDon/bao-cao-doanh-thu-bac-si?tuNgay=2026-10-01&denNgay=2026-10-30%0A - 200 null application/json; charset=utf-8 8.2003ms
+2026-10-21 09:05:03 [INF] Request starting HTTP/2 GET https://localhost:44392/api/HoaDon/bao-cao-doanh-thu-bac-si?tuNgay=2026-10-01&denNgay=2026-10-20 - application/json 241
+2026-10-21 09:05:03 [INF] Executing endpoint 'API.Controllers.HoaDonController.BaoCaoDoanhThuBacSi (PHongkhamDB)'
+2026-10-21 09:05:03 [INF] Route matched with {action = "BaoCaoDoanhThuBacSi", controller = "HoaDon"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult BaoCaoDoanhThuBacSi(System.Nullable`1[System.DateTime], System.Nullable`1[System.DateTime]) on controller API.Controllers.HoaDonController (PHongkhamDB).
+2026-10-21 09:05:03 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[Model.BaoCaoDoanhThuBacSiModel, PHongkhamDB, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-10-21 09:05:03 [INF] Executed action API.Controllers.HoaDonController.BaoCaoDoanhThuBacSi (PHongkhamDB) in 3.2041ms
+2026-10-21 09:05:03 [INF] Executed endpoint 'API.Controllers.HoaDonController.BaoCaoDoanhThuBacSi (PHongkhamDB)'
+2026-10-21 09:05:03 [INF] Request finished HTTP/2 GET https://localhost:44392/api/HoaDon/bao-cao-doanh-thu-bac-si?tuNgay=2026-10-01&denNgay=2026-10-20 - 200 null application/json; charset=utf-8 5.0157ms
+2026-10-21 09:05:31 [INF] Request starting HTTP/2 POST https://localhost:44392/api/HoaDon/thu-phi?maHoaDon=1&maAdmin=1 - null 0
+2026-10-21 09:05:31 [INF] CORS policy execution successful.
+2026-10-21 09:05:31 [INF] Executing endpoint 'API.Controllers.HoaDonController.ThuPhiHoaDon (PHongkhamDB)'
+2026-10-21 09:05:31 [INF] Route matched with {action = "ThuPhiHoaDon", controller = "HoaDon"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult ThuPhiHoaDon(Int32, Int32) on controller API.Controllers.HoaDonController (PHongkhamDB).
+2026-10-21 09:05:31 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType0`1[[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-10-21 09:05:31 [INF] Executed action API.Controllers.HoaDonController.ThuPhiHoaDon (PHongkhamDB) in 38.042ms
+2026-10-21 09:05:31 [INF] Executed endpoint 'API.Controllers.HoaDonController.ThuPhiHoaDon (PHongkhamDB)'
+2026-10-21 09:05:31 [INF] Request finished HTTP/2 POST https://localhost:44392/api/HoaDon/thu-phi?maHoaDon=1&maAdmin=1 - 200 null application/json; charset=utf-8 44.2862ms
+2026-10-21 09:06:06 [INF] Request starting HTTP/2 GET https://localhost:44392/api/HoaDon/thu-phi?maHoaDon=1&maAdmin=1 - application/json 241
+2026-10-21 09:06:06 [INF] Executing endpoint '405 HTTP Method Not Supported'
+2026-10-21 09:06:06 [INF] Executed endpoint '405 HTTP Method Not Supported'
+2026-10-21 09:06:06 [INF] Request finished HTTP/2 GET https://localhost:44392/api/HoaDon/thu-phi?maHoaDon=1&maAdmin=1 - 405 null null 4.8826ms
+2026-10-21 09:06:20 [INF] Request starting HTTP/2 GET https://localhost:44392/api/HoaDon/thu-phi - application/json 241
+2026-10-21 09:06:20 [INF] Executing endpoint '405 HTTP Method Not Supported'
+2026-10-21 09:06:20 [INF] Executed endpoint '405 HTTP Method Not Supported'
+2026-10-21 09:06:20 [INF] Request finished HTTP/2 GET https://localhost:44392/api/HoaDon/thu-phi - 405 null null 2.3533ms
+2026-10-21 09:06:33 [INF] Request starting HTTP/2 GET https://localhost:44392/api/HoaDon/thu-phi?maHoaDon=1&maAdmin=1%0A - application/json 241
+2026-10-21 09:06:33 [INF] Executing endpoint '405 HTTP Method Not Supported'
+2026-10-21 09:06:33 [INF] Executed endpoint '405 HTTP Method Not Supported'
+2026-10-21 09:06:33 [INF] Request finished HTTP/2 GET https://localhost:44392/api/HoaDon/thu-phi?maHoaDon=1&maAdmin=1%0A - 405 null null 2.4502ms
+2026-10-21 09:07:18 [INF] Request starting HTTP/2 GET https://localhost:44392/api/HoaDon/thu-phi - application/json 241
+2026-10-21 09:07:18 [INF] Executing endpoint '405 HTTP Method Not Supported'
+2026-10-21 09:07:18 [INF] Executed endpoint '405 HTTP Method Not Supported'
+2026-10-21 09:07:18 [INF] Request finished HTTP/2 GET https://localhost:44392/api/HoaDon/thu-phi - 405 null null 3.7831ms
+2026-10-21 09:07:22 [INF] Request starting HTTP/2 GET https://localhost:44392/api/HoaDon/thu-phi?maHoaDon=1&maAdmin=1 - application/json 241
+2026-10-21 09:07:22 [INF] Executing endpoint '405 HTTP Method Not Supported'
+2026-10-21 09:07:22 [INF] Executed endpoint '405 HTTP Method Not Supported'
+2026-10-21 09:07:22 [INF] Request finished HTTP/2 GET https://localhost:44392/api/HoaDon/thu-phi?maHoaDon=1&maAdmin=1 - 405 null null 1.2581ms
+2026-10-21 09:08:18 [INF] Request starting HTTP/2 POST https://localhost:44392/api/HoaDon/thu-phi?maHoaDon=1&maAdmin=1 - application/json 241
+2026-10-21 09:08:18 [INF] Executing endpoint 'API.Controllers.HoaDonController.ThuPhiHoaDon (PHongkhamDB)'
+2026-10-21 09:08:18 [INF] Route matched with {action = "ThuPhiHoaDon", controller = "HoaDon"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult ThuPhiHoaDon(Int32, Int32) on controller API.Controllers.HoaDonController (PHongkhamDB).
+2026-10-21 09:08:18 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType0`1[[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-10-21 09:08:18 [INF] Executed action API.Controllers.HoaDonController.ThuPhiHoaDon (PHongkhamDB) in 31.5958ms
+2026-10-21 09:08:18 [INF] Executed endpoint 'API.Controllers.HoaDonController.ThuPhiHoaDon (PHongkhamDB)'
+2026-10-21 09:08:18 [INF] Request finished HTTP/2 POST https://localhost:44392/api/HoaDon/thu-phi?maHoaDon=1&maAdmin=1 - 200 null application/json; charset=utf-8 33.5832ms
+2026-10-21 09:09:36 [INF] Request starting HTTP/2 POST https://localhost:44392/api/HoaDon/thu-phi?maHoaDon=1&maAdmin=2 - application/json 241
+2026-10-21 09:09:36 [INF] Executing endpoint 'API.Controllers.HoaDonController.ThuPhiHoaDon (PHongkhamDB)'
+2026-10-21 09:09:36 [INF] Route matched with {action = "ThuPhiHoaDon", controller = "HoaDon"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult ThuPhiHoaDon(Int32, Int32) on controller API.Controllers.HoaDonController (PHongkhamDB).
+2026-10-21 09:09:36 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType0`1[[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-10-21 09:09:36 [INF] Executed action API.Controllers.HoaDonController.ThuPhiHoaDon (PHongkhamDB) in 29.6619ms
+2026-10-21 09:09:36 [INF] Executed endpoint 'API.Controllers.HoaDonController.ThuPhiHoaDon (PHongkhamDB)'
+2026-10-21 09:09:36 [INF] Request finished HTTP/2 POST https://localhost:44392/api/HoaDon/thu-phi?maHoaDon=1&maAdmin=2 - 200 null application/json; charset=utf-8 30.9312ms
+2026-10-21 09:09:45 [INF] Request starting HTTP/2 POST https://localhost:44392/api/HoaDon/thu-phi?maHoaDon=1&maAdmin=20 - application/json 241
+2026-10-21 09:09:45 [INF] Executing endpoint 'API.Controllers.HoaDonController.ThuPhiHoaDon (PHongkhamDB)'
+2026-10-21 09:09:45 [INF] Route matched with {action = "ThuPhiHoaDon", controller = "HoaDon"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult ThuPhiHoaDon(Int32, Int32) on controller API.Controllers.HoaDonController (PHongkhamDB).
+2026-10-21 09:09:52 [INF] Executed action API.Controllers.HoaDonController.ThuPhiHoaDon (PHongkhamDB) in 7384.7234ms
+2026-10-21 09:09:52 [INF] Executed endpoint 'API.Controllers.HoaDonController.ThuPhiHoaDon (PHongkhamDB)'
+2026-10-21 09:09:52 [ERR] An unhandled exception has occurred while executing the request.
+System.Exception: The UPDATE statement conflicted with the FOREIGN KEY constraint "FK__hoa_don__ma_admi__59FA5E80". The conflict occurred in database "QuanLyPhongKham", table "dbo.nguoi_dung", column 'ma_nguoi_dung'.
+The statement has been terminated.
+   at DAL.HoaDonRepository.ThuPhiHoaDon(Int32 maHoaDon, Int32 maAdmin) in G:\0_Năm3\hướng dịch vụ\PHongkhamDB\DAL\HoaDonRepository.cs:line 48
+   at BLL.HoaDonBusiness.ThuPhiHoaDon(Int32 maHoaDon, Int32 maAdmin) in G:\0_Năm3\hướng dịch vụ\PHongkhamDB\BLL\HoaDonBusiness.cs:line 24
+   at API.Controllers.HoaDonController.ThuPhiHoaDon(Int32 maHoaDon, Int32 maAdmin) in G:\0_Năm3\hướng dịch vụ\PHongkhamDB\Controller\HoaDonController.cs:line 26
+   at lambda_method17(Closure, Object, Object[])
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.SyncActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeActionMethodAsync()
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeNextActionFilterAsync()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeInnerFilterAsync()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Routing.EndpointMiddleware.<Invoke>g__AwaitRequestTask|7_0(Endpoint endpoint, Task requestTask, ILogger logger)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Swashbuckle.AspNetCore.SwaggerUI.SwaggerUIMiddleware.Invoke(HttpContext httpContext)
+   at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)
+   at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)
+2026-10-21 09:09:52 [INF] Request finished HTTP/2 POST https://localhost:44392/api/HoaDon/thu-phi?maHoaDon=1&maAdmin=20 - 500 null text/plain; charset=utf-8 7451.7514ms
+2026-10-21 09:10:01 [INF] Request starting HTTP/2 POST https://localhost:44392/api/HoaDon/thu-phi?maHoaDon=1&maAdmin=2 - application/json 241
+2026-10-21 09:10:01 [INF] Executing endpoint 'API.Controllers.HoaDonController.ThuPhiHoaDon (PHongkhamDB)'
+2026-10-21 09:10:01 [INF] Route matched with {action = "ThuPhiHoaDon", controller = "HoaDon"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult ThuPhiHoaDon(Int32, Int32) on controller API.Controllers.HoaDonController (PHongkhamDB).
+2026-10-21 09:10:02 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType0`1[[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-10-21 09:10:02 [INF] Executed action API.Controllers.HoaDonController.ThuPhiHoaDon (PHongkhamDB) in 25.2512ms
+2026-10-21 09:10:02 [INF] Executed endpoint 'API.Controllers.HoaDonController.ThuPhiHoaDon (PHongkhamDB)'
+2026-10-21 09:10:02 [INF] Request finished HTTP/2 POST https://localhost:44392/api/HoaDon/thu-phi?maHoaDon=1&maAdmin=2 - 200 null application/json; charset=utf-8 26.0529ms
+2026-10-21 09:10:54 [INF] Request starting HTTP/2 PUT https://localhost:44392/api/HoaDon/huy/1 - null 0
+2026-10-21 09:10:54 [INF] CORS policy execution successful.
+2026-10-21 09:10:54 [INF] Executing endpoint 'API.Controllers.HoaDonController.HuyHoaDon (PHongkhamDB)'
+2026-10-21 09:10:54 [INF] Route matched with {action = "HuyHoaDon", controller = "HoaDon"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult HuyHoaDon(Int32) on controller API.Controllers.HoaDonController (PHongkhamDB).
+2026-10-21 09:10:54 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType0`1[[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-10-21 09:10:54 [INF] Executed action API.Controllers.HoaDonController.HuyHoaDon (PHongkhamDB) in 1.1859ms
+2026-10-21 09:10:54 [INF] Executed endpoint 'API.Controllers.HoaDonController.HuyHoaDon (PHongkhamDB)'
+2026-10-21 09:10:54 [INF] Request finished HTTP/2 PUT https://localhost:44392/api/HoaDon/huy/1 - 200 null application/json; charset=utf-8 5.7892ms
+2026-10-21 09:11:35 [INF] Request starting HTTP/2 PUT https://localhost:44392/api/HoaDon/huy/1 - application/json 241
+2026-10-21 09:11:35 [INF] Executing endpoint 'API.Controllers.HoaDonController.HuyHoaDon (PHongkhamDB)'
+2026-10-21 09:11:35 [INF] Route matched with {action = "HuyHoaDon", controller = "HoaDon"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult HuyHoaDon(Int32) on controller API.Controllers.HoaDonController (PHongkhamDB).
+2026-10-21 09:11:35 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType0`1[[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-10-21 09:11:35 [INF] Executed action API.Controllers.HoaDonController.HuyHoaDon (PHongkhamDB) in 1.5801ms
+2026-10-21 09:11:35 [INF] Executed endpoint 'API.Controllers.HoaDonController.HuyHoaDon (PHongkhamDB)'
+2026-10-21 09:11:35 [INF] Request finished HTTP/2 PUT https://localhost:44392/api/HoaDon/huy/1 - 200 null application/json; charset=utf-8 2.6899ms
+2026-10-21 09:17:35 [INF] User profile is available. Using 'C:\Users\DO NAM THANH\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-10-21 09:17:35 [INF] Request starting HTTP/2 GET https://localhost:44392/swagger/index.html - null null
+2026-10-21 09:17:35 [INF] Application started. Press Ctrl+C to shut down.
+2026-10-21 09:17:35 [INF] Hosting environment: Development
+2026-10-21 09:17:35 [INF] Content root path: G:\0_Năm3\hướng dịch vụ\PHongkhamDB
+2026-10-21 09:17:35 [INF] Request starting HTTP/2 GET https://localhost:44392/_framework/aspnetcore-browser-refresh.js - null null
+2026-10-21 09:17:35 [INF] Request starting HTTP/2 GET https://localhost:44392/_vs/browserLink - null null
+2026-10-21 09:17:35 [INF] Request finished HTTP/2 GET https://localhost:44392/swagger/index.html - 200 null text/html;charset=utf-8 194.1861ms
+2026-10-21 09:17:35 [INF] Request finished HTTP/2 GET https://localhost:44392/_framework/aspnetcore-browser-refresh.js - 200 16507 application/javascript; charset=utf-8 5.9501ms
+2026-10-21 09:17:35 [INF] Request finished HTTP/2 GET https://localhost:44392/_vs/browserLink - 200 null text/javascript; charset=UTF-8 41.9862ms
+2026-10-21 09:17:35 [INF] Request starting HTTP/2 GET https://localhost:44392/swagger/v1/swagger.json - null null
+2026-10-21 09:17:35 [INF] Request finished HTTP/2 GET https://localhost:44392/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 20.3842ms
+2026-10-21 09:17:46 [INF] Request starting HTTP/2 GET https://localhost:44392/api/HoaDon/danh-sach - null null
+2026-10-21 09:17:48 [INF] Executing endpoint 'API.Controllers.HoaDonController.LayDanhSach (PHongkhamDB)'
+2026-10-21 09:17:48 [INF] Route matched with {action = "LayDanhSach", controller = "HoaDon"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult LayDanhSach() on controller API.Controllers.HoaDonController (PHongkhamDB).
+2026-10-21 09:17:48 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[Model.HoaDonModel, PHongkhamDB, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-10-21 09:17:48 [INF] Executed action API.Controllers.HoaDonController.LayDanhSach (PHongkhamDB) in 679.5871ms
+2026-10-21 09:17:48 [INF] Executed endpoint 'API.Controllers.HoaDonController.LayDanhSach (PHongkhamDB)'
+2026-10-21 09:17:48 [INF] Request finished HTTP/2 GET https://localhost:44392/api/HoaDon/danh-sach - 200 null application/json; charset=utf-8 2830.3395ms
+2026-10-21 09:18:08 [INF] Request starting HTTP/2 POST https://localhost:44392/api/HoaDon/thu-phi?maHoaDon=1&maAdmin=2 - null 0
+2026-10-21 09:18:08 [INF] CORS policy execution successful.
+2026-10-21 09:18:08 [INF] Executing endpoint 'API.Controllers.HoaDonController.ThuPhiHoaDon (PHongkhamDB)'
+2026-10-21 09:18:08 [INF] Route matched with {action = "ThuPhiHoaDon", controller = "HoaDon"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult ThuPhiHoaDon(Int32, Int32) on controller API.Controllers.HoaDonController (PHongkhamDB).
+2026-10-21 09:18:15 [INF] Executed action API.Controllers.HoaDonController.ThuPhiHoaDon (PHongkhamDB) in 7258.3862ms
+2026-10-21 09:18:15 [INF] Executed endpoint 'API.Controllers.HoaDonController.ThuPhiHoaDon (PHongkhamDB)'
+2026-10-21 09:18:15 [ERR] An unhandled exception has occurred while executing the request.
+System.Exception: Người dùng không có quyền thu phí hoặc tài khoản đã bị khóa!
+   at DAL.HoaDonRepository.ThuPhiHoaDon(Int32 maHoaDon, Int32 maAdmin) in G:\0_Năm3\hướng dịch vụ\PHongkhamDB\DAL\HoaDonRepository.cs:line 48
+   at BLL.HoaDonBusiness.ThuPhiHoaDon(Int32 maHoaDon, Int32 maAdmin) in G:\0_Năm3\hướng dịch vụ\PHongkhamDB\BLL\HoaDonBusiness.cs:line 24
+   at API.Controllers.HoaDonController.ThuPhiHoaDon(Int32 maHoaDon, Int32 maAdmin) in G:\0_Năm3\hướng dịch vụ\PHongkhamDB\Controller\HoaDonController.cs:line 26
+   at lambda_method5(Closure, Object, Object[])
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.SyncActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeActionMethodAsync()
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeNextActionFilterAsync()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeInnerFilterAsync()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Routing.EndpointMiddleware.<Invoke>g__AwaitRequestTask|7_0(Endpoint endpoint, Task requestTask, ILogger logger)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Swashbuckle.AspNetCore.SwaggerUI.SwaggerUIMiddleware.Invoke(HttpContext httpContext)
+   at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)
+   at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)
+2026-10-21 09:18:15 [INF] Request finished HTTP/2 POST https://localhost:44392/api/HoaDon/thu-phi?maHoaDon=1&maAdmin=2 - 500 null text/plain; charset=utf-8 7319.8806ms
+2026-10-21 09:18:20 [INF] Request starting HTTP/2 POST https://localhost:44392/api/HoaDon/thu-phi?maHoaDon=1&maAdmin=1 - null 0
+2026-10-21 09:18:20 [INF] CORS policy execution successful.
+2026-10-21 09:18:20 [INF] Executing endpoint 'API.Controllers.HoaDonController.ThuPhiHoaDon (PHongkhamDB)'
+2026-10-21 09:18:20 [INF] Route matched with {action = "ThuPhiHoaDon", controller = "HoaDon"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult ThuPhiHoaDon(Int32, Int32) on controller API.Controllers.HoaDonController (PHongkhamDB).
+2026-10-21 09:18:20 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType0`1[[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-10-21 09:18:20 [INF] Executed action API.Controllers.HoaDonController.ThuPhiHoaDon (PHongkhamDB) in 12.0102ms
+2026-10-21 09:18:20 [INF] Executed endpoint 'API.Controllers.HoaDonController.ThuPhiHoaDon (PHongkhamDB)'
+2026-10-21 09:18:20 [INF] Request finished HTTP/2 POST https://localhost:44392/api/HoaDon/thu-phi?maHoaDon=1&maAdmin=1 - 200 null application/json; charset=utf-8 17.7328ms
+2026-10-21 09:18:43 [INF] Request starting HTTP/2 POST https://localhost:44392/api/HoaDon/thu-phi?maHoaDon=1&maAdmin=2 - application/json 241
+2026-10-21 09:18:43 [INF] Executing endpoint 'API.Controllers.HoaDonController.ThuPhiHoaDon (PHongkhamDB)'
+2026-10-21 09:18:43 [INF] Route matched with {action = "ThuPhiHoaDon", controller = "HoaDon"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult ThuPhiHoaDon(Int32, Int32) on controller API.Controllers.HoaDonController (PHongkhamDB).
+2026-10-21 09:18:45 [INF] Executed action API.Controllers.HoaDonController.ThuPhiHoaDon (PHongkhamDB) in 2107.0534ms
+2026-10-21 09:18:45 [INF] Executed endpoint 'API.Controllers.HoaDonController.ThuPhiHoaDon (PHongkhamDB)'
+2026-10-21 09:18:45 [ERR] An unhandled exception has occurred while executing the request.
+System.Exception: Người dùng không có quyền thu phí hoặc tài khoản đã bị khóa!
+   at DAL.HoaDonRepository.ThuPhiHoaDon(Int32 maHoaDon, Int32 maAdmin) in G:\0_Năm3\hướng dịch vụ\PHongkhamDB\DAL\HoaDonRepository.cs:line 48
+   at BLL.HoaDonBusiness.ThuPhiHoaDon(Int32 maHoaDon, Int32 maAdmin) in G:\0_Năm3\hướng dịch vụ\PHongkhamDB\BLL\HoaDonBusiness.cs:line 24
+   at API.Controllers.HoaDonController.ThuPhiHoaDon(Int32 maHoaDon, Int32 maAdmin) in G:\0_Năm3\hướng dịch vụ\PHongkhamDB\Controller\HoaDonController.cs:line 26
+   at lambda_method5(Closure, Object, Object[])
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.SyncActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeActionMethodAsync()
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeNextActionFilterAsync()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeInnerFilterAsync()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Routing.EndpointMiddleware.<Invoke>g__AwaitRequestTask|7_0(Endpoint endpoint, Task requestTask, ILogger logger)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Swashbuckle.AspNetCore.SwaggerUI.SwaggerUIMiddleware.Invoke(HttpContext httpContext)
+   at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)
+   at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)
+2026-10-21 09:18:45 [INF] Request finished HTTP/2 POST https://localhost:44392/api/HoaDon/thu-phi?maHoaDon=1&maAdmin=2 - 500 null text/plain; charset=utf-8 2116.3849ms
+2026-10-21 09:18:49 [INF] Request starting HTTP/2 POST https://localhost:44392/api/HoaDon/thu-phi?maHoaDon=1&maAdmin=1 - application/json 241
+2026-10-21 09:18:49 [INF] Executing endpoint 'API.Controllers.HoaDonController.ThuPhiHoaDon (PHongkhamDB)'
+2026-10-21 09:18:49 [INF] Route matched with {action = "ThuPhiHoaDon", controller = "HoaDon"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult ThuPhiHoaDon(Int32, Int32) on controller API.Controllers.HoaDonController (PHongkhamDB).
+2026-10-21 09:18:49 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType0`1[[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-10-21 09:18:49 [INF] Executed action API.Controllers.HoaDonController.ThuPhiHoaDon (PHongkhamDB) in 4.1848ms
+2026-10-21 09:18:49 [INF] Executed endpoint 'API.Controllers.HoaDonController.ThuPhiHoaDon (PHongkhamDB)'
+2026-10-21 09:18:49 [INF] Request finished HTTP/2 POST https://localhost:44392/api/HoaDon/thu-phi?maHoaDon=1&maAdmin=1 - 200 null application/json; charset=utf-8 5.3078ms

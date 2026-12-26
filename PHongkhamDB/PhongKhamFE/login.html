@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Đăng nhập - Hệ thống Quản lý Phòng khám</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" rel="stylesheet">
+    <link href="css/style.css" rel="stylesheet">
+</head>
+<body class="login-page d-flex align-items-center justify-content-center p-3">
+    <div class="card login-card shadow-lg p-4">
+        <div class="text-center mb-4">
+            <div class="d-inline-flex align-items-center justify-content-center rounded-circle bg-success-subtle text-success mb-3" style="width:64px;height:64px;">
+                <i class="fa-solid fa-hospital fa-2x"></i>
+            </div>
+            <h4 class="fw-bold mb-1">PHÒNG KHÁM ĐA KHOA</h4>
+            <p class="text-muted small mb-0">Hệ thống Quản lý Khám chữa bệnh</p>
+        </div>
+
+        <div id="loginError" class="alert alert-danger py-2 d-none small"></div>
+
+        <form id="loginForm">
+            <div class="mb-3">
+                <label class="form-label fw-semibold">Tài khoản</label>
+                <div class="input-group">
+                    <span class="input-group-text"><i class="fa-solid fa-user"></i></span>
+                    <input type="text" id="taiKhoan" class="form-control" placeholder="Nhập tài khoản..." required>
+                </div>
+            </div>
+            <div class="mb-3">
+                <label class="form-label fw-semibold">Mật khẩu</label>
+                <div class="input-group">
+                    <span class="input-group-text"><i class="fa-solid fa-lock"></i></span>
+                    <input type="password" id="matKhau" class="form-control" placeholder="Nhập mật khẩu..." required>
+                </div>
+            </div>
+            <button type="submit" id="btnLogin" class="btn btn-success w-100 py-2 fw-semibold">
+                <i class="fa-solid fa-right-to-bracket me-2"></i>Đăng nhập
+            </button>
+        </form>
+
+        <hr class="my-4">
+        <div class="text-center">
+            <small class="text-muted d-block mb-2"></small>
+            <div class="d-flex justify-content-center gap-2 flex-wrap">
+                <button type="button" class="btn btn-outline-danger btn-sm" onclick="fillDemo('admin')">Admin</button>
+                <button type="button" class="btn btn-outline-primary btn-sm" onclick="fillDemo('bacsi1')">Bác sĩ</button>
+                <button type="button" class="btn btn-outline-success btn-sm" onclick="fillDemo('benhnhan1')">Bệnh nhân</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/api.js"></script>
+    <script>
+        if (getToken() && getUser()) {
+            window.location.href = "index.html";
+        }
+
+        function fillDemo(username) {
+            document.getElementById("taiKhoan").value = username;
+            document.getElementById("matKhau").value = "123456";
+        }
+
+        document.getElementById("loginForm").addEventListener("submit", async (e) => {
+            e.preventDefault();
+            const errBox = document.getElementById("loginError");
+            const btn = document.getElementById("btnLogin");
+            errBox.classList.add("d-none");
+            btn.disabled = true;
+            btn.innerHTML = '<span class="spinner-border spinner-border-sm me-2"></span>Đang đăng nhập...';
+
+            try {
+                const res = await apiRequest("/NguoiDung/dang-nhap", "POST", {
+                    tai_khoan: document.getElementById("taiKhoan").value.trim(),
+                    mat_khau: document.getElementById("matKhau").value.trim()
+                });
+                saveAuth(res);
+                window.location.href = "index.html";
+            } catch (err) {
+                errBox.textContent = err.message || "Không thể kết nối máy chủ Backend!";
+                errBox.classList.remove("d-none");
+            } finally {
+                btn.disabled = false;
+                btn.innerHTML = '<i class="fa-solid fa-right-to-bracket me-2"></i>Đăng nhập';
+            }
+        });
+    </script>
+</body>
+</html>
