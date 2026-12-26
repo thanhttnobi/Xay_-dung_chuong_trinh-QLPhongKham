@@ -1,0 +1,116 @@
+:root {
+    --primary: #0f766e;
+    --primary-dark: #115e59;
+    --sidebar-width: 260px;
+}
+
+body {
+    background-color: #f1f5f9;
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Màn hình đăng nhập */
+.login-page {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #0f766e 0%, #0ea5e9 100%);
+}
+
+.login-card {
+    max-width: 430px;
+    width: 100%;
+    border: none;
+    border-radius: 16px;
+}
+
+/* Khung ứng dụng chính */
+.sidebar {
+    width: var(--sidebar-width);
+    min-height: 100vh;
+    background: #0f172a;
+    color: #e2e8f0;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 100;
+}
+
+.sidebar .brand {
+    padding: 20px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    font-weight: 700;
+    font-size: 1.15rem;
+    color: #fff;
+}
+
+.sidebar .nav-link {
+    color: #cbd5e1;
+    padding: 12px 20px;
+    border-radius: 8px;
+    margin: 4px 12px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.sidebar .nav-link:hover,
+.sidebar .nav-link.active {
+    background: var(--primary);
+    color: #fff;
+}
+
+.main-wrapper {
+    margin-left: var(--sidebar-width);
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.topbar {
+    background: #fff;
+    border-bottom: 1px solid #e2e8f0;
+    padding: 14px 24px;
+}
+
+.content-area {
+    padding: 24px;
+    flex: 1;
+}
+
+.stat-card {
+    border: none;
+    border-radius: 12px;
+    transition: transform 0.15s;
+}
+
+.stat-card:hover {
+    transform: translateY(-2px);
+}
+
+.allergy-alert {
+    color: #dc2626;
+    font-weight: 600;
+}
+
+/* Chế độ In Đơn Thuốc & Hóa Đơn (chỉ in vùng #printArea) */
+#printArea {
+    display: none;
+}
+
+@media print {
+    body * {
+        visibility: hidden;
+    }
+    #printArea, #printArea * {
+        visibility: visible;
+    }
+    #printArea {
+        display: block !important;
+        position: fixed;
+        inset: 0;
+        background: #fff;
+        padding: 20px;
+        z-index: 9999;
+    }
+}
